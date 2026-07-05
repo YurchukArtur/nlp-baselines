@@ -1,0 +1,10 @@
+model,dataset,synthetic_recall,synthetic_lwr,synthetic_acc,real_recall,real_lwr,real_acc
+mDeBERTa-v3-base,V1,100.0,13.6,89.7,90.7,5.0,93.9
+mDeBERTa-v3-base,V2,94.5,0.0,98.7,85.6,0.1,96.3
+mDeBERTa-v3-base,V3,98.6,0.6,99.2,70.4,0.8,92.0
+DeBERTa-v3-base,V1,99.6,4.9,96.2,86.3,0.2,96.3
+DeBERTa-v3-base,V2,98.3,7.9,93.6,85.8,0.1,96.4
+DeBERTa-v3-base,V3,89.8,0.5,97.2,67.1,1.1,90.9
+RoBERTa-base,V1,99.2,10.0,92.2,85.8,0.1,96.3
+RoBERTa-base,V2,97.6,6.8,94.2,85.6,0.1,96.3
+RoBERTa-base,V3,97.1,1.4,98.2,56.4,0.7,88.5

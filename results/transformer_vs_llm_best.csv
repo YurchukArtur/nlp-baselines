@@ -1,0 +1,5 @@
+approach,model,dataset,synthetic_recall,synthetic_lwr,real_recall,latency_ms
+Transformer (Full FT),mDeBERTa-v3-base,V3,98.6,0.6,70.4,12.3
+Transformer (Full FT),mDeBERTa-v3-base,V2,94.5,0.0,85.6,12.2
+LLM (QLoRA),Qwen2.5-3B-Instruct,V3,100.0,0.1,64.5,72.8
+LLM (QLoRA),Qwen2.5-3B-Instruct,V1,99.8,2.9,85.7,73.5

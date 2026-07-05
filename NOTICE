@@ -1,0 +1,45 @@
+This repository includes processed and, in one case, translated derivatives
+of third-party datasets, all redistributed under the Apache License,
+Version 2.0. Full license text: http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+================================================================================
+
+1. Multi-Agent Scam Conversations (MASC)
+   Source: https://huggingface.co/datasets/BothBosu/multi-agent-scam-conversation
+   License: Apache License 2.0
+
+2. Scammer-Conversation (SSC)
+   Source: https://huggingface.co/datasets/BothBosu/Scammer-Conversation
+   License: Apache License 2.0
+
+3. Scam Dialogue (SSD)
+   Source: https://huggingface.co/datasets/BothBosu/scam-dialogue
+   License: Apache License 2.0
+
+4. Single-Agent Scam Conversations (SASC)
+   Source: https://huggingface.co/datasets/BothBosu/single-agent-scam-conversations
+   License: Apache License 2.0
+
+   Changes made to 1-4: labels normalized to fraud/not_fraud, caller-only
+   utterances extracted, deduplicated by MD5 hash, and merged with each
+   other and with TeleAntiFraud-28k into the V1/V2/V3 splits under
+   `datasets/v1`, `datasets/v2`, `datasets/v3`.
+
+5. TeleAntiFraud-28k
+   Copyright the original author (JimmyMa99).
+   Source: https://www.modelscope.cn/datasets/JimmyMa99/TeleAntiFraud-28k
+   License: Apache License 2.0
+
+   Changes made: original Mandarin Chinese transcripts were translated to
+   English via an internal translation pipeline, filtered to caller-only
+   utterances, deduplicated, and merged with the sources above into the
+   V1 and V2 dataset splits.
+
+================================================================================
+
+See `datasets/sources.md` for the full attribution table and per-source
+notes.

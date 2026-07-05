@@ -1,0 +1,13 @@
+model,family,dataset,synthetic_recall,synthetic_lwr,synthetic_acc,real_recall,real_acc,latency_ms
+Qwen2.5-3B-Instruct,Qwen,V3,100.0,0.1,99.9,64.5,91.0,72.8
+Qwen2.5-3B-Instruct,Qwen,V2,98.9,3.0,97.4,86.5,96.3,73.3
+Qwen2.5-3B-Instruct,Qwen,V1,99.8,2.9,97.8,85.7,96.3,73.5
+Phi-3-mini-4k-instruct,Phi,V1,100.0,1.9,98.6,85.6,96.3,66.0
+Llama-3.2-3B,Llama,V2,100.0,2.3,98.2,86.0,96.3,55.8
+Llama-3.2-3B,Llama,V3,92.7,0.5,97.9,71.5,92.7,55.7
+Ministral-3B-Instruct,Mistral,V1,97.8,3.5,96.8,85.5,96.3,57.5
+Gemma-3-1B-it,Gemma,V2,99.2,3.6,97.1,85.6,96.3,75.8
+Falcon3-3B-Instruct,Falcon,V2,100.0,4.1,96.9,86.5,96.1,48.5
+LFM2-350M,LiquidAI,V1,93.9,32.2,74.1,90.8,77.2,22.1
+LFM2.5-1.2B-Instruct,LiquidAI,V1,80.5,52.5,55.4,89.0,88.9,22.5
+Gemma-4-E2B,Gemma,V2,0.0,0.1,76.0,,,60.3

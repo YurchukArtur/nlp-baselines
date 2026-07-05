@@ -1,0 +1,751 @@
+{"text": "This is an urgent message from the Internal Revenue Service.\nYou have an outstanding tax debt of $3,847.\nIf you do not call back immediately, a warrant will be issued for your arrest.", "label": "fraud"}
+{"text": "Hello, I'm calling from the IRS enforcement division.\nOur records show you owe back taxes from 2021 and 2022.\nThis is your final notice before we involve local law enforcement.", "label": "fraud"}
+{"text": "Hi yeah this is the tax office calling.\nWe've been trying to reach you about an unpaid balance.\nYou need to settle this today or face serious legal consequences.", "label": "fraud"}
+{"text": "This message is for the homeowner.\nThe IRS has filed a lien against your property due to unpaid federal taxes.\nPress 1 to speak with an agent immediately.", "label": "fraud"}
+{"text": "Good afternoon, I'm calling from the federal tax collection bureau.\nYou have an active case number.\nThe easiest way to resolve this is with a same-day payment.", "label": "fraud"}
+{"text": "We are calling to inform you that legal proceedings have been initiated against your Social Security number due to tax evasion.\nYou must act now.", "label": "fraud"}
+{"text": "Yo this is the IRS, we got a situation with your account, there's like unpaid taxes from when you were freelancing, you gotta pay today or they're sending someone out.", "label": "fraud"}
+{"text": "This is a final tax liability notice.\nTo avoid criminal charges, you must purchase gift cards to the value of $2,500 and call us back with the codes.", "label": "fraud"}
+{"text": "Good morning, I represent the state revenue authority.\nYour employer has flagged an inconsistency in your withholding taxes from the last three years.\nWe need to resolve this urgently.", "label": "fraud"}
+{"text": "Our automated system has detected a tax fraud attempt linked to your file.\nTo protect yourself, you need to verify your information with us right now.", "label": "fraud"}
+{"text": "Your Social Security number has been suspended due to suspicious activity in three states.\nPlease call back immediately to avoid arrest.", "label": "fraud"}
+{"text": "This is the Social Security Administration.\nWe have detected your SSN was used in a criminal investigation in Texas.\nYou must verify your identity immediately.", "label": "fraud"}
+{"text": "Hello ma'am, your Social Security benefits are being put on hold because our system flagged unusual activity.\nI need to confirm a few details to restore your account.", "label": "fraud"}
+{"text": "We're calling to let you know your Social Security number has been linked to drug trafficking activities.\nUnless you cooperate with us now, you will be detained.", "label": "fraud"}
+{"text": "Hi, quick call from SSA compliance.\nYour number was used to open fourteen bank accounts.\nWe've frozen your number for safety but need your cooperation to clear it.", "label": "fraud"}
+{"text": "Your Social Security number has been compromised.\nTo secure it we need you to move your savings into a protected federal account temporarily.", "label": "fraud"}
+{"text": "Bro your SSN got flagged by some federal system, they're saying it was used for money laundering, you gotta call the hotline today.", "label": "fraud"}
+{"text": "This is an automated notice.\nYour Social Security number will be permanently deactivated in 24 hours unless you press 1 to speak with an officer.", "label": "fraud"}
+{"text": "Good evening, I'm calling from the Department of Social Services.\nThere's a warrant issued under your SSN.\nBefore police arrive at your door, we want to give you the chance to resolve this.", "label": "fraud"}
+{"text": "We have received a complaint about suspicious usage of your benefits number.\nWe need your full number to verify the complaint isn't related to you.", "label": "fraud"}
+{"text": "This is Officer Martinez from the county sheriff's office.\nThere is an active warrant for your arrest.\nYou can resolve this before we dispatch officers to your address.", "label": "fraud"}
+{"text": "Hello, I'm calling from the local police precinct.\nYou missed a court date and a bench warrant has been issued.\nWe're giving you one hour to contact us.", "label": "fraud"}
+{"text": "We are notifying you that you have an outstanding criminal warrant.\nIf you hang up, officers will be dispatched immediately.\nStay on the line.", "label": "fraud"}
+{"text": "This is a courtesy call from law enforcement.\nA warrant in your name came up in a routine check.\nYou can clear it with a fine payment over the phone today.", "label": "fraud"}
+{"text": "Hey, I'm a detective working a fraud case and your name came up.\nThere's a warrant but I want to give you the chance to explain before things escalate.", "label": "fraud"}
+{"text": "Grandma, it's serious \u2014 the detective said you need to call them back.\nThere's a warrant connected to your address and they said it could affect the whole family.", "label": "fraud"}
+{"text": "This call is from the fugitive apprehension unit.\nYou have been identified as a person of interest.\nCall this number back within the hour.", "label": "fraud"}
+{"text": "There is a warrant for your arrest linked to identity theft.\nYou are being given the opportunity to clear this by confirming your identity with us now.", "label": "fraud"}
+{"text": "Yo this is real, I got a buddy at the precinct and your name came up on a warrant list, you need to handle this today or they're picking you up.", "label": "fraud"}
+{"text": "Our department has a protocol for pre-arrest contact.\nYou have twenty-four hours to respond before officers are formally dispatched.\nThis is your only warning.", "label": "fraud"}
+{"text": "This is the U.S. Immigration and Customs Enforcement agency.\nWe have flagged your visa status and require your immediate cooperation.", "label": "fraud"}
+{"text": "Hello, we are calling from immigration enforcement.\nThere is a violation on file linked to your entry record.\nYou must resolve this before a deportation order is filed.", "label": "fraud"}
+{"text": "Your immigration case has been flagged for review.\nFailure to comply will result in immediate detention.\nPress 1 to speak with an officer now.", "label": "fraud"}
+{"text": "I'm calling from the immigration compliance office.\nWe need to verify your documents as part of a routine audit.\nCan you confirm your visa number?", "label": "fraud"}
+{"text": "We have received a report about an undocumented individual at your address.\nYou need to call us back to clarify your status before we investigate.", "label": "fraud"}
+{"text": "This is an urgent notice.\nYour work authorization has been flagged.\nYou could lose your employment authorization and face removal unless you act today.", "label": "fraud"}
+{"text": "Hey, this is from the immigration office downtown.\nThere's some paperwork problem with your case and it's gonna be a big problem if we don't fix it fast.", "label": "fraud"}
+{"text": "Your student visa is under review due to a compliance issue with your enrollment.\nYou need to confirm your status immediately or face cancellation.", "label": "fraud"}
+{"text": "We are calling to inform you that your application has been flagged due to inconsistencies.\nYou must pay a resolution fee today to avoid case termination.", "label": "fraud"}
+{"text": "This is the border protection office.\nYour name was flagged at a port of entry.\nWe need to speak with you urgently before we escalate the case.", "label": "fraud"}
+{"text": "This is customs and border protection.\nA package in your name has been seized containing illegal substances.\nYou must call back immediately.", "label": "fraud"}
+{"text": "Hello, we're calling from international customs.\nA parcel addressed to you has been flagged at the border.\nYou owe a release fee of $349 to receive it.", "label": "fraud"}
+{"text": "Your shipment has been detained at customs due to an unpaid import duty.\nTo avoid seizure, you must pay within 48 hours.", "label": "fraud"}
+{"text": "This is the customs enforcement bureau.\nA parcel linked to your address was found to contain prohibited items.\nWe need your cooperation in our investigation.", "label": "fraud"}
+{"text": "Hi dear, this is from the post office customs division.\nYour package from overseas has a small customs charge before we can release it.\nIt's only $75.", "label": "fraud"}
+{"text": "Your international parcel has triggered an alert.\nTo confirm you are the legitimate recipient and not involved in smuggling, we need to verify your information.", "label": "fraud"}
+{"text": "Bro there's a package at customs that's like registered to your address and they're saying there's contraband in it, you gotta clear it before the feds get involved.", "label": "fraud"}
+{"text": "This is an automated alert from the national customs agency.\nA package requiring payment has been held.\nPress 1 to release your item and pay the fee.", "label": "fraud"}
+{"text": "Good morning, I'm calling from DHL customs.\nYour shipment from abroad has a $120 unpaid duty.\nWithout payment today it will be destroyed.", "label": "fraud"}
+{"text": "Your package has been intercepted by customs.\nOur investigation team needs to speak with you regarding the contents before we can determine next steps.", "label": "fraud"}
+{"text": "This call is from the court administration office.\nYou failed to appear for jury duty and a fine of $1,200 has been issued.\nYou must pay today to avoid arrest.", "label": "fraud"}
+{"text": "Hello, I'm calling from the courthouse.\nThere is a contempt of court charge on file for your missed jury appearance.\nThis can be resolved with a payment.", "label": "fraud"}
+{"text": "You have been identified as having ignored a jury summons.\nA judge has ordered a fine.\nIf unpaid within 24 hours, a warrant will be issued.", "label": "fraud"}
+{"text": "This is a courtesy reminder from the county court.\nYour jury duty fine remains unpaid.\nWe are offering a reduced rate if you settle today.", "label": "fraud"}
+{"text": "Hey, I'm calling from the court's jury enforcement division.\nYou missed your service date and we've been authorized to collect the penalty over the phone.", "label": "fraud"}
+{"text": "Honey, the court called about jury duty you missed, they're saying there's a fine and if you don't pay they'll send officers, please call them back, I'm worried.", "label": "fraud"}
+{"text": "Our records indicate you were a no-show for federal jury duty.\nThis is a federal offense.\nTo settle this matter discreetly, you may pay a reduced fine now.", "label": "fraud"}
+{"text": "This is the jury compliance office.\nYour refusal to serve has been logged.\nThe judge is giving you one chance to pay the fine before escalating to criminal charges.", "label": "fraud"}
+{"text": "You have an outstanding jury duty violation.\nWe accept payment by phone using prepaid cards, wire transfer, or cryptocurrency.", "label": "fraud"}
+{"text": "I'm calling because your name came up on a delinquent jury list.\nIt's an easy fix \u2014 just a $500 payment and the case is closed immediately.", "label": "fraud"}
+{"text": "Your national identification number has been flagged for unauthorized use.\nTo prevent permanent suspension, call our security line immediately.", "label": "fraud"}
+{"text": "This is the identity verification bureau.\nYour national ID has been linked to a financial crime.\nWe are giving you the opportunity to clear your name today.", "label": "fraud"}
+{"text": "Hello, your government ID has been deactivated due to suspicious activity.\nYou must verify your details with us to reactivate it.", "label": "fraud"}
+{"text": "Your national identification card is being suspended in 48 hours.\nThis will affect your ability to access government services, banking, and travel.", "label": "fraud"}
+{"text": "We are from the national records bureau.\nYour ID number was used to register businesses illegally.\nWe need your cooperation to clear the record.", "label": "fraud"}
+{"text": "Sir, your ID has been compromised.\nWe've locked it for your protection but need you to verify through our secure line to unlock it.", "label": "fraud"}
+{"text": "Urgent notice: your identification is under review for suspected forgery.\nFailure to respond will result in permanent suspension and possible prosecution.", "label": "fraud"}
+{"text": "Hey, government ID systems got breached and yours was one of the ones affected.\nYou need to call back to get it re-secured before someone uses it.", "label": "fraud"}
+{"text": "Your ID has been used to file a fraudulent tax return.\nWe've flagged it but you must act now to prevent further misuse.", "label": "fraud"}
+{"text": "This is the department of citizen services.\nA court order requires your ID to be suspended pending investigation.\nCall back to provide your statement.", "label": "fraud"}
+{"text": "This is border control.\nYour passport has been flagged during a routine scan.\nWe need to speak with you as part of an active investigation.", "label": "fraud"}
+{"text": "Hello, our border security division has opened a case linked to your travel history.\nYou are required to cooperate immediately.", "label": "fraud"}
+{"text": "Your recent international travel has raised concerns.\nA secondary review has been initiated and we need to verify your declaration records.", "label": "fraud"}
+{"text": "This is from international border operations.\nWe intercepted a communication tied to your passport number involving contraband movement.", "label": "fraud"}
+{"text": "Ma'am, border authorities have flagged your name in connection with someone who crossed illegally.\nWe are not accusing you but need to ask some questions.", "label": "fraud"}
+{"text": "Your passport has been placed on a watchlist following an incident at a border crossing.\nYou must call the investigation line before traveling again.", "label": "fraud"}
+{"text": "Hey this is border compliance, we got a flag on your name from a crossing last fall, nothing major yet but you need to call back before it gets escalated.", "label": "fraud"}
+{"text": "This is an automated border security notice.\nYour name has matched a record requiring identity confirmation.\nPress 1 to speak with an agent.", "label": "fraud"}
+{"text": "Good afternoon.\nYour passport details were recovered from a seized vehicle at the border.\nWe'd like to speak with you before involving the FBI.", "label": "fraud"}
+{"text": "Your travel document has been placed under review.\nTo lift the hold, you must pay a processing fee and submit to a remote verification interview.", "label": "fraud"}
+{"text": "This is the National Anti-Fraud Taskforce.\nWe have been investigating scam activity and your account has been identified as a potential victim.\nWe are here to help you recover your funds.", "label": "fraud"}
+{"text": "Hello, I'm calling from the federal consumer protection division.\nWe believe you've been targeted by a scam and we want to help you get your money back.", "label": "fraud"}
+{"text": "Good morning.\nI'm a government investigator working a major fraud case.\nYour name came up as someone who was defrauded.\nWe can recover your money but need to act fast.", "label": "fraud"}
+{"text": "We are contacting victims of a recent financial scam.\nYou are entitled to a refund.\nTo process it, we need your bank account number for the direct deposit.", "label": "fraud"}
+{"text": "This is the anti-fraud recovery bureau.\nWe've seized funds from a criminal operation and you're on the list of affected victims eligible for reimbursement.", "label": "fraud"}
+{"text": "Hi dear, this is the government fraud help line.\nWe've been trying to reach you because you may be owed compensation from a recent settlement.", "label": "fraud"}
+{"text": "We're part of a government-backed initiative to protect seniors from phone fraud.\nWe've detected suspicious calls being made to your number and want to help.", "label": "fraud"}
+{"text": "This is the cryptocurrency fraud investigation unit.\nWe know you lost funds in a crypto investment.\nWe have the perpetrators in custody and can recover your assets.", "label": "fraud"}
+{"text": "Hello, I represent the consumer financial protection bureau.\nYou are eligible for a restitution payment.\nTo release it, there is a small administrative fee of $200.", "label": "fraud"}
+{"text": "Good afternoon, I'm calling from a government task force.\nWe've identified that your identity was used in a fraud ring.\nWe can clear your record but need your cooperation.", "label": "fraud"}
+{"text": "This is Interpol.\nYour name has appeared in an international money laundering investigation.\nYou are required to cooperate or face extradition.", "label": "fraud"}
+{"text": "Hello, I'm calling from the Interpol liaison office.\nYour financial accounts have been flagged in a cross-border criminal case.\nWe need your full cooperation.", "label": "fraud"}
+{"text": "This message is from Interpol's cyber division.\nYour internet activity has been linked to a criminal network.\nYou have 12 hours to contact us.", "label": "fraud"}
+{"text": "Good morning, Interpol has issued a red notice connected to your passport.\nBefore this becomes public record, we are offering you the chance to cooperate.", "label": "fraud"}
+{"text": "I am an agent with Interpol's financial crimes unit.\nWe have evidence your accounts have received proceeds from criminal activity abroad.", "label": "fraud"}
+{"text": "Your name was flagged in a database shared between twenty-seven countries.\nAn Interpol case file has been opened.\nYou must report to us within 24 hours.", "label": "fraud"}
+{"text": "This is urgent.\nInterpol has authorized local law enforcement to detain you unless you cooperate with our investigation today.", "label": "fraud"}
+{"text": "Hey, I'm a contractor working with Interpol on a cybercrime case.\nYour IP address showed up in our investigation.\nWe need to remote into your device to verify.", "label": "fraud"}
+{"text": "Interpol has placed a hold on your international banking access.\nTo lift it, you must verify your identity and pay a clearance fee of $800.", "label": "fraud"}
+{"text": "We are reaching out as a professional courtesy before Interpol escalates.\nYou have been named in an affidavit.\nCooperation today can prevent formal charges.", "label": "fraud"}
+{"text": "This is an automated alert from your bank.\nWe have detected unusual activity on your account.\nPlease press 1 to speak with our fraud department immediately.", "label": "fraud"}
+{"text": "Hi, I'm calling from your bank's fraud prevention team.\nWe noticed a transaction attempt from a device we don't recognize.\nCan you confirm the last purchase you made?", "label": "fraud"}
+{"text": "Good morning, this is First National Bank security.\nYour debit card was just used for a $900 purchase in another state.\nDid you authorize that?", "label": "fraud"}
+{"text": "We're calling from your bank regarding suspicious login attempts on your online account.\nTo secure it, we need to verify your credentials.", "label": "fraud"}
+{"text": "Hello ma'am, our system flagged three rapid transactions on your account this morning.\nWe need you to confirm your identity to investigate further.", "label": "fraud"}
+{"text": "This is fraud prevention.\nWe've placed a temporary hold on your account due to suspected unauthorized access.\nTo lift the hold, verify your details with me now.", "label": "fraud"}
+{"text": "Yo, the bank texted me saying your joint account got flagged, and they asked me to have you call them, something about fraud on the account.", "label": "fraud"}
+{"text": "This is an automated bank security message.\nYour account has been locked.\nTo unlock it, please provide your card number and PIN for verification.", "label": "fraud"}
+{"text": "Good afternoon, I'm a fraud analyst at your bank.\nI've been assigned your case.\nThere are five transactions totaling $2,400 that need your review immediately.", "label": "fraud"}
+{"text": "We have blocked a wire transfer from your account for $5,000.\nSomeone may have your online banking credentials.\nCan you confirm your username so we can secure the account?", "label": "fraud"}
+{"text": "Your account requires immediate verification due to a system upgrade.\nFailure to verify within 24 hours will result in your account being suspended.", "label": "fraud"}
+{"text": "Hello, this is account services.\nWe are updating our customer records and need to verify your information to keep your account active.", "label": "fraud"}
+{"text": "Hi, we're conducting a mandatory verification for all accounts opened before 2020.\nI just need your date of birth and account number.", "label": "fraud"}
+{"text": "Your account has triggered a compliance flag.\nWe need to verify your identity before your access is restricted.", "label": "fraud"}
+{"text": "This is a courtesy call.\nYour account is scheduled for deactivation unless you complete our verification process by end of day.", "label": "fraud"}
+{"text": "Grandpa it's me, I lost my wallet and I'm using my friend's phone, the bank needs to verify your account to add me as a cardholder, can you give them your info?", "label": "fraud"}
+{"text": "Hi, this is online security.\nA new device tried to access your account.\nTo stop the access, confirm your security questions and we'll lock it immediately.", "label": "fraud"}
+{"text": "We're updating KYC records as required by federal regulations.\nCould you please confirm your Social Security number and account number?", "label": "fraud"}
+{"text": "Your account verification has expired.\nTo avoid being locked out, please confirm your card details including the three-digit code on the back.", "label": "fraud"}
+{"text": "Good evening, your account is about to be permanently closed due to lack of verification.\nI can process this right now if you have two minutes.", "label": "fraud"}
+{"text": "Hello, this is your bank's card services team.\nYour debit card has been flagged and we need to run a quick security check to keep it active.", "label": "fraud"}
+{"text": "Your debit card was declined for a suspicious transaction.\nBefore we re-enable it, we need to verify the full card number and expiry date.", "label": "fraud"}
+{"text": "Hi, we're calling from card protection services.\nThere's been an attempt to clone your debit card.\nWe're securing it now but need your CVV to complete the lock.", "label": "fraud"}
+{"text": "This is an urgent security alert.\nYour card has been used at an ATM 400 miles from your home address.\nPress 1 if you did not authorize this withdrawal.", "label": "fraud"}
+{"text": "Your debit card is showing signs of compromise.\nOur fraud team needs you to read your 16-digit card number so we can cancel and reissue it right away.", "label": "fraud"}
+{"text": "I'm so sorry to bother you ma'am, this is card services, I know this is unusual but we've had a system breach and need to manually verify affected cards.", "label": "fraud"}
+{"text": "Hey quick call about your debit card, there was a weird charge that popped up and we just need to verify a few digits to confirm it was you.", "label": "fraud"}
+{"text": "Your card is being used right now at a gas station in Florida.\nTo freeze it immediately, confirm your account PIN with me over the phone.", "label": "fraud"}
+{"text": "Good morning, I'm from your bank's high-risk transaction team.\nYour card was declined at a jewelry store.\nDid you attempt that purchase?", "label": "fraud"}
+{"text": "We are sending you a replacement card but need to confirm the old card's full details first so we can transfer your settings correctly.", "label": "fraud"}
+{"text": "This is an automated alert.\nA purchase of $1,450 was just made on your credit card ending in 4821.\nPress 1 if you did not make this purchase.", "label": "fraud"}
+{"text": "Hi, I'm calling from your credit card's fraud protection team.\nWe stopped a charge from an online retailer in Singapore.\nDid you initiate that?", "label": "fraud"}
+{"text": "Your card was just attempted at a luxury retailer for $3,200.\nI'm calling to confirm whether you authorized that charge.", "label": "fraud"}
+{"text": "We've flagged two purchases in rapid succession on your card \u2014 one from an electronics store and one for a money transfer.\nWere those you?", "label": "not_fraud"}
+{"text": "Hello, your card has been used for a recurring subscription you may not have signed up for.\nTo cancel and get a refund, I'll need to verify your card number.", "label": "fraud"}
+{"text": "Hi dear, this is credit card security.\nWe noticed you haven't used your card in a while and a large charge just appeared.\nDoes a $900 hotel booking sound right?", "label": "fraud"}
+{"text": "Bro your card just got used for some gaming platform subscription overseas, I'm from fraud services, I can cancel it but I need the card number to pull up the account.", "label": "fraud"}
+{"text": "An international charge of $670 on your credit card was flagged.\nTo dispute it and get a refund processed today, I need to verify your billing address and CVV.", "label": "fraud"}
+{"text": "Your card has been placed on a temporary hold following suspicious activity.\nTo remove the hold, confirm the last four purchases you made with the card.", "label": "fraud"}
+{"text": "Good evening, your credit limit has been breached by fraudulent charges.\nI can reverse them right now but I need your card details to process the reversal.", "label": "fraud"}
+{"text": "Hello, this is your bank's wire department.\nWe have a transfer pending for $12,000 that requires verbal authorization.\nCan you confirm this is your request?", "label": "fraud"}
+{"text": "We're calling to authorize an outgoing wire from your business account.\nWe need two-factor confirmation.\nCan you read us the code sent to your phone?", "label": "fraud"}
+{"text": "Your bank has flagged an international wire for $8,500.\nBefore releasing it, we need your phone authorization.\nDid you submit this transfer request online?", "label": "fraud"}
+{"text": "This is the treasury operations team.\nA wire is queued for release.\nThis is a routine verbal authorization call.\nPlease confirm your name, account number, and security word.", "label": "fraud"}
+{"text": "Hi, this is your relationship manager at the bank.\nThere's a wire transfer your accountant submitted.\nI just need your go-ahead before we process it.", "label": "fraud"}
+{"text": "Hello sir, this is urgent.\nAn unauthorized wire was caught in progress.\nTo reverse it we need to initiate a counter-transfer, but we need your account credentials to do so.", "label": "fraud"}
+{"text": "Good morning, I'm calling from wire fraud prevention.\nA transfer is going out in two hours.\nIf you didn't authorize it, I need your login details to stop it.", "label": "fraud"}
+{"text": "Hey, this is Mike from the treasury desk.\nWe got a wire instruction from your email but the amount looks large so I'm doing a verbal confirm.\nIs $45,000 right?", "label": "not_fraud"}
+{"text": "This is fraud control.\nSomeone is attempting to wire money internationally from your account right now.\nI can block it but I need your one-time passcode.", "label": "fraud"}
+{"text": "We need verbal confirmation to release the wire you set up through our mobile app.\nCan you confirm the receiving account number and amount?", "label": "not_fraud"}
+{"text": "This is the online banking security team.\nYour account password was reset by an unrecognized device.\nTo undo this, confirm your current password immediately.", "label": "fraud"}
+{"text": "Hello, your online banking profile has been locked due to too many failed login attempts.\nTo recover it, we need to verify your username and password.", "label": "fraud"}
+{"text": "We are calling because your online banking credentials were detected on a dark web data breach.\nWe are resetting your account for safety and need to verify your identity.", "label": "fraud"}
+{"text": "Your banking app has flagged an unusual sign-in from an overseas IP address.\nWe've initiated a mandatory reset and need your old password to complete the process.", "label": "fraud"}
+{"text": "Hi, this is online banking support.\nWe're migrating to a new security system and all customers need to re-verify before the transition tomorrow.", "label": "fraud"}
+{"text": "Your online banking access has been suspended.\nThis call is to guide you through the reinstatement process.\nI'll need your account number and the answer to your security question.", "label": "fraud"}
+{"text": "Mom I think I accidentally reset your banking password online using the wrong account, the bank said to call them so they can fix it, here they are.", "label": "not_fraud"}
+{"text": "This is a security notification.\nYour bank account password will expire in one hour.\nTo prevent being locked out, please reset it by confirming your current credentials.", "label": "fraud"}
+{"text": "Good afternoon, our records show you recently requested a password change.\nTo finalize it, we need to confirm it was you by verifying the last four digits of your SSN.", "label": "fraud"}
+{"text": "You've been enrolled in our new enhanced security system.\nTo activate it, we'll send a code to your phone and you'll need to read it back to me.", "label": "fraud"}
+{"text": "This is ATM security services.\nYour card was skimmed at a machine in your city.\nWe're investigating and need to verify the transactions you made this week.", "label": "fraud"}
+{"text": "Hello, we're from the bank's ATM fraud division.\nYour card details were retrieved from a compromised machine.\nWe're temporarily freezing ATM access for your protection.", "label": "fraud"}
+{"text": "Your ATM PIN was captured by a skimming device.\nWe need you to confirm your PIN so we can verify the compromised version matches what we have on record.", "label": "fraud"}
+{"text": "We've identified a skimmer on an ATM you regularly use.\nFive transactions were made overnight.\nDid you withdraw cash after 10pm last night?", "label": "fraud"}
+{"text": "Good morning, ATM investigation team here.\nWe're tracking a fraud ring that skimmed 200 cards.\nYours is on the list.\nDo not use your card until we complete our investigation.", "label": "fraud"}
+{"text": "This is an alert from your bank.\nYour card was used at an ATM you've never visited before, 87 miles away.\nWere you in that area?", "label": "fraud"}
+{"text": "Hi darling, the bank called me first because I'm listed as an emergency contact.\nThey said your ATM card was compromised and you need to call them.", "label": "fraud"}
+{"text": "Your debit card ATM withdrawals have been suspended following a skimming alert.\nTo reinstate access, please verify your card and PIN over this secure line.", "label": "fraud"}
+{"text": "We are investigating an ATM network breach.\nAs a precaution, we've flagged your card.\nCan you tell me the PIN you normally use so we can check if it's been compromised?", "label": "fraud"}
+{"text": "Good evening.\nThis is the ATM security hotline.\nThere's been a $400 unauthorized withdrawal from your account.\nTo get a full refund, confirm your identity with us now.", "label": "fraud"}
+{"text": "This is PayPal security.\nYour account has been limited due to unusual activity.\nTo restore access, we need to verify your email and password.", "label": "fraud"}
+{"text": "Hello, this is Revolut fraud team.\nA transfer of \u00a3850 is pending from your account to an unknown recipient.\nDid you authorize this?", "label": "fraud"}
+{"text": "Hi, this is Wise customer security.\nYour account was logged into from a new device in Germany.\nWas that you?", "label": "fraud"}
+{"text": "This is PayPal.\nYour account has been flagged for violating our terms of service.\nTo avoid permanent suspension, verify your bank details linked to your account.", "label": "fraud"}
+{"text": "Good afternoon, Venmo security calling.\nSomeone attempted to change the phone number on your account.\nTo cancel the change, confirm your current password.", "label": "fraud"}
+{"text": "Hey, this is CashApp support.\nThere's a $200 charge pending and once it processes it can't be reversed.\nI need your cashtag and PIN to block it.", "label": "fraud"}
+{"text": "This is PayPal's resolution center.\nYou've received a disputed payment and your account balance is negative.\nTo resolve this, we need your linked card details.", "label": "fraud"}
+{"text": "Hello dear, Wise is calling about a flagged international transfer on your account.\nSomeone may have hacked in.\nCan I get your login email to investigate?", "label": "fraud"}
+{"text": "Revolut has temporarily suspended your account.\nThere's a button in the app to appeal, but that takes days.\nI can reinstate it right now over the phone.", "label": "fraud"}
+{"text": "This is PayPal premium support.\nYour business account is being reviewed for fraud.\nTo speed up the review, confirm the last four transactions you processed.", "label": "fraud"}
+{"text": "Hi, this is bank security.\nWe've sent a one-time password to your mobile.\nCan you read it back to confirm your identity?", "label": "fraud"}
+{"text": "We are blocking an unauthorized login to your account right now.\nThe OTP that just arrived on your phone is the key to stopping it.\nPlease read it to me quickly.", "label": "fraud"}
+{"text": "This is online banking fraud prevention.\nTo verify it's you and not the hacker, read me the six-digit code we just sent.", "label": "fraud"}
+{"text": "Your account is being accessed right now.\nWe need the OTP immediately to lock out the intruder.\nEvery second counts.", "label": "fraud"}
+{"text": "Hi sweetheart, I got locked out of my banking app.\nThe bank sent a code to your phone by mistake.\nCan you read it to me so I can get back in?", "label": "fraud"}
+{"text": "This is Revolut.\nAn OTP was sent to confirm a device change.\nIf you didn't request this, read us the code so we can cancel the request.", "label": "fraud"}
+{"text": "We're from the digital banking team.\nTo verify your account ownership, read back the code we've sent.\nThis is standard security procedure.", "label": "fraud"}
+{"text": "You've been selected for our new enhanced security upgrade.\nAn OTP will arrive shortly.\nReading it to me completes your enrollment.", "label": "fraud"}
+{"text": "This is the bank.\nThe OTP we sent expires in 60 seconds and then we cannot protect your account.\nPlease read it immediately.", "label": "fraud"}
+{"text": "Your mobile banking session was hijacked.\nThe OTP we sent can reverse the session.\nWe need it now before the thief completes a transfer.", "label": "fraud"}
+{"text": "Hello, we're calling from the bank's fraud refund department.\nYou were overcharged last year and are eligible for a $400 refund.\nCan I process this to your account now?", "label": "fraud"}
+{"text": "Good news \u2014 our audit identified a duplicate charge on your account from 18 months ago.\nWe can refund $650 but we need your account details to process it.", "label": "fraud"}
+{"text": "We're issuing refunds to customers affected by a billing error.\nYour refund is $220.\nI just need to confirm your card number to send it.", "label": "fraud"}
+{"text": "Your bank has settled a class action lawsuit and you're receiving a payment.\nTo deposit $380 into your account, confirm your routing and account numbers.", "label": "fraud"}
+{"text": "Hi ma'am, this is card services.\nWe found a fee that was incorrectly charged over 24 months.\nThe total refund is $1,140.\nWe just need remote access to your device to process it.", "label": "fraud"}
+{"text": "Great news \u2014 you're receiving a government stimulus refund.\nTo avoid a check in the mail, give me your bank details and I can deposit it directly today.", "label": "fraud"}
+{"text": "We're processing your insurance refund of $560.\nThe easiest way is if you purchase a gift card and read us the number \u2014 we'll then transfer the equivalent amount to your bank.", "label": "fraud"}
+{"text": "Hello, I'm calling about a warranty refund from a product you purchased.\nWe owe you $189 but the system requires your debit card number to send the money.", "label": "fraud"}
+{"text": "This is the tax refund processing center.\nYour tax return generated a larger refund than originally calculated.\nTo receive the extra $730, verify your information.", "label": "fraud"}
+{"text": "Hey, your telecoms provider overcharged you for two years.\nI'm authorized to refund $480.\nI just need access to your phone's banking app to initiate the transfer.", "label": "fraud"}
+{"text": "This is Microsoft technical support.\nWe have detected a serious virus on your Windows computer.\nYou must allow us to connect remotely to fix it immediately.", "label": "fraud"}
+{"text": "Hello, I'm calling from Microsoft Windows security team.\nYour computer has been flagged for sending error reports related to malware activity.", "label": "fraud"}
+{"text": "Your Microsoft license has expired and your computer is now unprotected.\nWe need remote access to renew it and remove any threats.", "label": "fraud"}
+{"text": "This is Microsoft support.\nWe are shutting down your Windows account due to a critical security breach in 24 hours unless you let us resolve it now.", "label": "fraud"}
+{"text": "Hi, we're getting diagnostic signals from your computer to our servers.\nThere are 47 infected files that need to be removed immediately.", "label": "fraud"}
+{"text": "Good afternoon, Microsoft has identified your computer as part of a botnet.\nYour internet will be terminated unless we perform a remote clean-up.", "label": "fraud"}
+{"text": "Grandma, my work computer might have given your computer a virus, Microsoft called me and said they'll call you too, just let them fix it, it's free.", "label": "fraud"}
+{"text": "Your Windows Defender subscription is expiring today.\nIf you don't renew now, your computer will be exposed to all online threats within the hour.", "label": "fraud"}
+{"text": "We detected unauthorized access to your Microsoft account from a foreign country.\nTo secure it, download this tool and give me the code it generates.", "label": "fraud"}
+{"text": "This is Microsoft.\nYour computer has been sending us crash reports for weeks.\nThe issue is severe and requires urgent remote repair.\nCan you go to your computer now?", "label": "fraud"}
+{"text": "This is Apple support.\nYour Apple ID has been compromised and is being used to make purchases in another country.\nPress 1 to speak with a specialist.", "label": "fraud"}
+{"text": "Your iCloud account has been locked due to suspicious activity.\nThis is Apple security calling to help you restore access before your data is deleted.", "label": "fraud"}
+{"text": "Hi, this is Apple ID recovery.\nWe detected someone attempting to turn off Find My iPhone on your device.\nAre you currently trying to do that?", "label": "fraud"}
+{"text": "Your Apple account will be permanently disabled in two hours due to multiple failed verification attempts.\nThis is your only chance to protect it.", "label": "fraud"}
+{"text": "This is Apple billing.\nYou've been charged $99 for a subscription you may not have signed up for.\nCall us back to dispute the charge and get a refund.", "label": "fraud"}
+{"text": "Hello ma'am, we're calling from Apple Care.\nYour iPhone has flagged a security breach and personal data including photos may be at risk.", "label": "fraud"}
+{"text": "This is Apple's fraud prevention team.\nSomeone just purchased $600 of App Store gift cards using your account.\nDid you authorize that?", "label": "fraud"}
+{"text": "Your Apple ID password was just changed by someone in Russia.\nTo reverse this and secure your account, provide the 6-digit code sent to your old number.", "label": "fraud"}
+{"text": "Hi, Apple tech support here.\nWe noticed your device has been jailbroken without your knowledge.\nThis exposes all your banking apps.\nLet us fix it remotely.", "label": "fraud"}
+{"text": "We're calling about an unusual sign-in to your iCloud from a Windows PC.\nIf you didn't do this, we'll need your Apple ID and password to lock the account.", "label": "fraud"}
+{"text": "This is Google security.\nYour Gmail account has been accessed from an unfamiliar location.\nWe are calling to help you secure it immediately.", "label": "fraud"}
+{"text": "Hello, Google has detected that your account password has been exposed in a data breach.\nWe need to guide you through a manual reset right now.", "label": "fraud"}
+{"text": "Your Google account is at risk.\nWe've detected that all your Drive files may be downloaded by a third party.\nTo stop this, confirm your recovery email.", "label": "fraud"}
+{"text": "This is Google Chrome security.\nYour browser has been compromised and is transmitting your passwords to a hacker.\nYou need to reset everything now.", "label": "fraud"}
+{"text": "Hi, Google Workspace enterprise support here.\nYour organization's admin account has been breached.\nWe need your admin credentials to assess the damage.", "label": "fraud"}
+{"text": "Your YouTube channel has been flagged for copyright violations and will be terminated in 24 hours.\nCall back to appeal or your entire Google account will be banned.", "label": "fraud"}
+{"text": "This is Google verification calling.\nYour account was used to post spam from an unfamiliar device.\nTo remove the device, provide your verification code.", "label": "fraud"}
+{"text": "Good morning, we're from Google's trust and safety division.\nYour account is scheduled for deletion due to inactivity and policy violations.\nThis call can prevent it.", "label": "fraud"}
+{"text": "Hey, Google detected malware on your Android phone sending your data to servers overseas.\nWe need remote access to your device to contain the breach.", "label": "fraud"}
+{"text": "Your Google Pay account has been used for an unauthorized transaction.\nTo reverse it, confirm your Google account password and we'll file the dispute.", "label": "fraud"}
+{"text": "Your antivirus subscription expired three days ago.\nYour computer is now completely unprotected.\nI can renew it for you right now over the phone.", "label": "fraud"}
+{"text": "This is Norton security calling.\nYour annual subscription lapsed and we've detected three threats already attempting to enter your device.", "label": "fraud"}
+{"text": "Hello, your McAfee protection ended yesterday.\nWe're offering a two-year renewal at a discounted rate of $299.\nShall I process that now?", "label": "fraud"}
+{"text": "We're calling to let you know your antivirus is no longer active.\nFor $49.99 I can reinstate it immediately and also do a quick security scan remotely.", "label": "fraud"}
+{"text": "Your device protection expired and we've already flagged unusual outbound traffic.\nTo stop it, let me process your renewal and connect to clean your system.", "label": "fraud"}
+{"text": "Hi Mom, your antivirus thing expired.\nThe company called me because you're listed as my contact.\nThey're calling you next to fix it, just let them do it.", "label": "fraud"}
+{"text": "Congratulations \u2014 you are eligible for a free antivirus upgrade.\nHowever, I need to connect remotely to install it.\nIs your computer on?", "label": "fraud"}
+{"text": "Your antivirus flagged 23 infected files this morning.\nWe paused the threats but your subscription expired so we can't fully remove them without payment.", "label": "fraud"}
+{"text": "Hi, this is Avast premium support.\nWe're auto-renewing your subscription but the charge declined.\nTo keep protection active, can you give me your card details?", "label": "fraud"}
+{"text": "Your current antivirus has been blacklisted by cybersecurity agencies.\nYou need to uninstall it now and let us install a safer version remotely.", "label": "fraud"}
+{"text": "Hi, this is tech support.\nWe're receiving error logs from your computer and need to connect remotely to diagnose the issue.\nIs your computer on?", "label": "fraud"}
+{"text": "Your device is sending distress signals to our monitoring servers.\nTo prevent data loss, I need you to download AnyDesk and give me the access code.", "label": "fraud"}
+{"text": "We're from your ISP's tech department.\nYour router is showing signs of hacking.\nWe need remote access to your computer to fix the router settings.", "label": "fraud"}
+{"text": "Hi Grandma, I got hacked and the tech guys need to use your computer temporarily to fix mine.\nCan you let them in?", "label": "fraud"}
+{"text": "This is Microsoft certified support.\nTo verify your problem, run TeamViewer and share the ID and password with me.", "label": "fraud"}
+{"text": "Hello, this is your company's IT department.\nWe're doing a mandatory security audit and need remote access to all employee devices today.", "label": "fraud"}
+{"text": "We're from global IT security services.\nYour IP address has been compromised.\nAllow remote access and we'll run a sweep in fifteen minutes.", "label": "fraud"}
+{"text": "Hi, I'm from tech support services.\nI'll need remote access to check your browser for spyware.\nOnce I'm in I'll also run an optimization for free.", "label": "fraud"}
+{"text": "Your computer's firewall has been disabled by malware.\nI can re-enable it remotely but I need you to lower your security settings first to let me in.", "label": "fraud"}
+{"text": "This is online PC repair.\nWe offer a free diagnostic.\nJust give me the access code from your remote desktop tool and I'll check everything in a few minutes.", "label": "fraud"}
+{"text": "This is an urgent notice from your electricity provider.\nYour account has an overdue balance and your power will be disconnected in one hour unless payment is made.", "label": "fraud"}
+{"text": "Hello, this is the power company.\nYour electricity will be shut off today due to a missed payment.\nYou can avoid disconnection by paying $180 over the phone right now.", "label": "fraud"}
+{"text": "Your electric service has been flagged for disconnection due to an unpaid balance of $340.\nThis is your final notice before we send a technician to remove your meter.", "label": "fraud"}
+{"text": "Good morning.\nWe're calling from the utility company.\nA crew is scheduled to disconnect your electricity in two hours.\nA payment today will stop the order.", "label": "fraud"}
+{"text": "Your electricity account is severely past due.\nWe accept gift cards for immediate payment to prevent disconnection.\nPress 1 to pay by prepaid card.", "label": "fraud"}
+{"text": "Hi, quick call from your power company \u2014 there's a $90 balance that needs to be cleared today or we're scheduling a disconnection for tomorrow morning.", "label": "fraud"}
+{"text": "This is a courtesy disconnection warning.\nYour power will go off at 3pm today.\nTo stop it, call our payment hotline right now with your card ready.", "label": "fraud"}
+{"text": "Grandpa, the electricity company keeps calling and they said if you don't pay today they're switching you off.\nI can't come over.\nCan you pay them on the phone?", "label": "fraud"}
+{"text": "Your solar energy credit has been miscalculated and you owe a back balance of $620.\nPay today to avoid disconnection and penalty fees.", "label": "fraud"}
+{"text": "This is an automated disconnection notice.\nYour electricity service ends in 45 minutes.\nVisit our payment page or call our agent immediately to stay connected.", "label": "fraud"}
+{"text": "This is your mobile carrier.\nYour account is being suspended in two hours due to unpaid charges.\nTo avoid losing your number, pay now over the phone.", "label": "fraud"}
+{"text": "Hello, your SIM card is scheduled for deactivation due to suspicious activity.\nTo protect your number, we need to verify your account PIN.", "label": "fraud"}
+{"text": "Your mobile number has been flagged for unusual international usage.\nWe're suspending it unless you confirm your identity immediately.", "label": "fraud"}
+{"text": "Hi, this is carrier security.\nYour account is being used in a SIM swap attempt.\nTo block it, confirm your name, last four of SSN, and account PIN.", "label": "fraud"}
+{"text": "Your mobile account will be terminated at midnight due to a violation of our terms of service.\nCall us back to understand the violation and prevent termination.", "label": "fraud"}
+{"text": "We're calling from your mobile provider.\nYour account is $35 overdue and your calls will stop working by end of day.\nA quick payment now avoids that.", "label": "fraud"}
+{"text": "Hey, your carrier called me saying your contract is being cancelled for non-payment.\nThey said they tried you but got no answer.\nYou need to call them today.", "label": "not_fraud"}
+{"text": "Your mobile data plan is being cancelled.\nIf you want to keep your current number and data, you must upgrade your account within the next 24 hours.", "label": "fraud"}
+{"text": "This is carrier fraud protection.\nYour line is being used to send spam texts.\nWe're suspending it for safety.\nTo reactivate it, confirm your account credentials.", "label": "fraud"}
+{"text": "Good afternoon, your contract ended last week and your service is now prepaid with a $0 balance.\nTop up now or calls will fail immediately.", "label": "fraud"}
+{"text": "This is your carrier's account security team.\nSomeone has attempted to transfer your number to a new SIM.\nTo cancel the transfer, verify your account PIN.", "label": "fraud"}
+{"text": "Hi, we detected a SIM change request on your account submitted online an hour ago.\nIf that wasn't you, we need to verify your identity to block it.", "label": "fraud"}
+{"text": "Hello, a SIM swap is processing on your account right now.\nIn about ten minutes your phone will stop working.\nI can halt it but need your full account details.", "label": "fraud"}
+{"text": "Your mobile number is being ported to another carrier.\nDid you request this?\nIf not, confirm your name, date of birth, and PIN so we can reverse it.", "label": "fraud"}
+{"text": "We have a SIM swap request that requires your verbal authorization.\nIf this was not you, say so now and I'll need your account password to lock it.", "label": "fraud"}
+{"text": "Hi, this is network security.\nA SIM fraud alert is open on your account.\nTo protect yourself, give me the OTP you just received and I'll cancel the swap.", "label": "fraud"}
+{"text": "Good evening.\nYour account is at risk of SIM hijacking.\nTo secure it, I need to send you a verification link and you must click it within two minutes.", "label": "fraud"}
+{"text": "This is an urgent security call.\nYour number is being stolen.\nGive me the code from your authenticator app and we'll lock the attacker out immediately.", "label": "fraud"}
+{"text": "Your SIM card was reported stolen.\nWe've frozen your account.\nTo unfreeze it, verify the last four digits of the card linked to your account.", "label": "fraud"}
+{"text": "Hi, we're doing emergency SIM fraud verification.\nYour number is at risk.\nCan you confirm the PIN you set up when you activated your account?", "label": "fraud"}
+{"text": "Hello, this is DHL delivery services.\nWe have a parcel for you but there is a small customs fee of $18 required before we can release it.\nHow would you like to pay?", "label": "fraud"}
+{"text": "Your DHL package has been held at our facility due to an incomplete address.\nTo redeliver, confirm your full address and a $12 redelivery fee applies.", "label": "fraud"}
+{"text": "We attempted to deliver a DHL package but there was no one home.\nThe storage fee is now $8 per day.\nPay now to avoid further charges and receive your item.", "label": "fraud"}
+{"text": "This is DHL express.\nYour shipment contains goods that attract a 15% import duty.\nThe total is $67.\nPlease pay over the phone to release your package today.", "label": "fraud"}
+{"text": "Hi, DHL here.\nYour package was flagged at customs for a missing import declaration.\nThere's a $45 penalty you must clear before we can deliver.", "label": "fraud"}
+{"text": "Good afternoon, this is DHL.\nA sender has shipped you a gift but there are applicable taxes of $29.\nWould you like to pay now and receive delivery tomorrow?", "label": "fraud"}
+{"text": "Your DHL parcel is sitting in our warehouse and we keep trying to contact you.\nThere's now a $55 storage and handling fee due.\nShall I take payment now?", "label": "fraud"}
+{"text": "Hey, DHL called the office about a package for you but they need payment first.\nThey gave me this number to have you call them.\nSomething about import taxes.", "label": "fraud"}
+{"text": "This is DHL automated delivery.\nPress 1 to pay your $14 outstanding delivery fee by card to receive your parcel tomorrow.", "label": "fraud"}
+{"text": "DHL here.\nYour next-day delivery is on hold because the sender underestimated the shipping cost.\nYou need to cover a $25 shortfall.\nCan I process that now?", "label": "fraud"}
+{"text": "This is the postal service.\nWe have a parcel that could not be delivered due to an incorrect postcode.\nPlease confirm your address and pay a $3 redelivery fee.", "label": "fraud"}
+{"text": "Hello, your certified mail item has been at the post office for two weeks.\nDue to storage, a $15 fee is now required for collection or redelivery.", "label": "fraud"}
+{"text": "We were unable to deliver your tracked package today.\nTo reschedule, confirm your full home address and pay a nominal $7 handling fee.", "label": "fraud"}
+{"text": "Your parcel was returned to the sorting facility due to an insufficient address.\nA $10 re-dispatch fee applies.\nShall I process your card now?", "label": "fraud"}
+{"text": "Good morning, the postal service has a piece of registered mail in your name requiring a signature and a small customs clearance of $22.", "label": "fraud"}
+{"text": "Grandma, the post office called me about a package for you.\nThey need a fee to redeliver.\nI said you'd call them back.\nThe number is on the paper they left.", "label": "fraud"}
+{"text": "Your package is at the post office but it has an outstanding balance of $6.40 in postage.\nPay today or it will be returned to sender.", "label": "fraud"}
+{"text": "This is an automated postal service message.\nYour delivery is on hold.\nPress 2 to pay $4.99 and reschedule your delivery for tomorrow.", "label": "fraud"}
+{"text": "We have a large parcel that requires someone present for delivery.\nA scheduling fee of $19 applies to book a 2-hour window.\nCan I take your card?", "label": "fraud"}
+{"text": "Hello, your international postal item has been held pending payment of duties totaling $38.\nIf unpaid within 48 hours it will be seized.", "label": "fraud"}
+{"text": "Congratulations!\nYou have been selected as a winner of the international lottery.\nYour prize is $450,000.\nTo claim it, a processing fee of $500 is required.", "label": "fraud"}
+{"text": "Good news!\nYour email was randomly selected in the UK National Lottery.\nYou've won \u00a385,000.\nWe just need to verify your identity and collect a small tax fee.", "label": "fraud"}
+{"text": "Hello, I'm calling from the international prize bureau.\nYou've been awarded $1.2 million.\nTo process your claim, you'll need to pay a $1,500 release fee.", "label": "fraud"}
+{"text": "Your telephone number was entered into a global lottery by your phone carrier.\nYou've won $75,000.\nPress 1 to claim your prize.", "label": "fraud"}
+{"text": "Congratulations, you've been selected out of 3 million entries to receive $250,000.\nAll we need is your banking information to wire the funds.", "label": "fraud"}
+{"text": "Hi dear, you've won a European lottery.\nTo release the funds, you must first pay the government tax of $800.\nOnce paid, $500,000 will be deposited within 48 hours.", "label": "fraud"}
+{"text": "This is the international lottery commission.\nYour winning ticket number has been verified.\nWe need your passport details and processing fee to finalize your claim.", "label": "fraud"}
+{"text": "You have won a jackpot of $2 million in the annual global lottery.\nCongratulations.\nHowever, a customs bond of $1,200 is required to transfer the prize money.", "label": "fraud"}
+{"text": "Hey, I know this sounds crazy but I work for a lottery agency and your name just came up on the winner list.\nI'm not supposed to tell you but I wanted to give you a heads up.", "label": "fraud"}
+{"text": "Your number was randomly generated by our system as the monthly lottery beneficiary. $180,000 awaits you.\nConfirm your mailing address and a small notary fee of $300.", "label": "fraud"}
+{"text": "Congratulations!\nYou've been selected to receive a free five-night vacation to the Bahamas.\nPress 1 to claim your trip before it expires.", "label": "fraud"}
+{"text": "Good news!\nYou've won a luxury resort stay for two.\nThere's no catch \u2014 we just need a refundable $199 deposit to hold your booking.", "label": "fraud"}
+{"text": "You've been awarded an all-inclusive Caribbean cruise for two people.\nTo activate your prize, you'll need to pay a port tax of $149 per person.", "label": "fraud"}
+{"text": "Hi, you filled out a survey last month and were chosen for a complimentary vacation package.\nWe just need your credit card to hold the reservation.", "label": "fraud"}
+{"text": "Congratulations, you've qualified for our grand prize vacation giveaway \u2014 seven nights in Mexico, flights included.\nActivation requires just a $99 processing fee.", "label": "fraud"}
+{"text": "Your name was drawn at a local home show.\nYou've won a three-day vacation getaway!\nTo secure the booking, there's a small $79 administrative fee.", "label": "fraud"}
+{"text": "You've won an exclusive timeshare preview vacation.\nFlights, hotel, and meals included.\nJust attend a 90-minute presentation.\nShall I lock in your dates?", "label": "fraud"}
+{"text": "Good afternoon.\nYou were selected from millions of entries for a VIP holiday in Hawaii.\nOur records show you've never claimed a prize with us.\nTo do so, pay $250 in fees.", "label": "fraud"}
+{"text": "Grandma, I entered you in a sweepstakes and you actually won a trip!\nBut they need a card number to confirm you're a real person.\nCan I give them your details?", "label": "fraud"}
+{"text": "This is your final notification that a resort vacation in your name expires in 24 hours.\nA $175 claim fee will release your two-week European holiday.", "label": "fraud"}
+{"text": "Sweetheart, I'm in trouble.\nI was robbed at the hotel and I have no money, no cards, nothing.\nI need you to wire me $800 immediately, I'll pay you back the second I get home.", "label": "fraud"}
+{"text": "Babe I got into a car accident here and I'm in the hospital.\nI'm okay but I need $1,200 for the medical bill before they'll release me.\nCan you transfer it?", "label": "fraud"}
+{"text": "I know this is sudden but I'm stuck in customs at the airport.\nThey're holding my luggage and I need to pay a $500 fee or I miss my flight.\nPlease help.", "label": "fraud"}
+{"text": "My love, I can't access my bank account from abroad.\nI just need $300 to cover food and lodging until I get back next week.\nI promise I'll repay everything.", "label": "fraud"}
+{"text": "I'm so embarrassed but I've run out of money on this trip.\nThe hotel wants payment tomorrow morning.\nCan you send $600 via wire?\nI've never asked before.", "label": "fraud"}
+{"text": "I'm being detained at the airport.\nCustoms found something in my luggage that isn't mine.\nI need $2,000 for a lawyer to get me released.\nPlease, I'm scared.", "label": "fraud"}
+{"text": "My visa was rejected at the border and I'm being sent back unless I pay a $1,500 penalty fee.\nYou're the only one I can call.\nPlease help.", "label": "fraud"}
+{"text": "Babe, I'm at the airport and they found a package in my checked bag I swear I know nothing about.\nThey want $3,000 to release me without charges.\nPlease come through.", "label": "fraud"}
+{"text": "I'm stuck in transit.\nMy connecting flight was missed and now there's a $400 change fee to book the next available.\nI have no cash and my card isn't working.", "label": "not_fraud"}
+{"text": "Hi darling, they are saying I have overstayed my visa and I need to pay a fine of $900 immediately or they're putting me in a detention center.\nI'm terrified.", "label": "fraud"}
+{"text": "Grandma, it's me, I'm in jail.\nI got into some trouble last night.\nPlease don't tell Mom and Dad.\nI just need $1,500 for bail.\nCan you help?", "label": "fraud"}
+{"text": "Hi, this is Officer Johnson calling on behalf of your grandson.\nHe's been arrested and his bail is set at $2,000.\nHe asked me to contact you directly.", "label": "fraud"}
+{"text": "Grandpa, I had a car accident and I was drinking.\nI don't want my parents to know.\nThe lawyer said I need $1,200 by this afternoon to avoid jail time.", "label": "fraud"}
+{"text": "This is a public defender's office.\nYour grandson has been detained following an incident.\nHe needs funds transferred today to process his release.", "label": "fraud"}
+{"text": "Grandma please, I know you're going to be upset but I messed up.\nI need you to send gift cards \u2014 five $300 Apple gift cards \u2014 to pay the bail bondsman.\nIt's urgent.", "label": "fraud"}
+{"text": "Hi, I'm calling for your granddaughter.\nShe was in a minor accident and is being held. $800 in cash needs to be delivered to the courthouse today.", "label": "fraud"}
+{"text": "Gran it's Jamie.\nI'm embarrassed but I'm in trouble.\nMy friend dared me to do something stupid and now I'm in a cell.\nPlease send $600 using Zelle.\nTell no one.", "label": "fraud"}
+{"text": "Your grandson has been detained at the border crossing with undeclared goods.\nAn attorney fee of $2,500 is needed immediately to prevent charges being filed.", "label": "fraud"}
+{"text": "Hello, I'm calling from the sheriff's department.\nYour grandchild is in custody.\nBail has been set.\nI've been asked to connect you with their attorney now.", "label": "fraud"}
+{"text": "Nana I'm so scared.\nI got arrested at a protest and they say I need to post $1,000 to get out tonight.\nYou're my only hope.\nDon't tell anyone please.", "label": "fraud"}
+{"text": "We have your daughter.\nDo not call the police.\nIf you want to see her again, wire $10,000 immediately.\nWe are watching you.", "label": "fraud"}
+{"text": "Mom it's me, I've been taken \u2014 [muffled] \u2014 please do what they say, they have a\u2014", "label": "fraud"}
+{"text": "Your son is with us.\nHe is safe for now.\nDeposit $8,000 in Bitcoin to this address within two hours or we will harm him.", "label": "fraud"}
+{"text": "We have your wife.\nWe know where you work.\nWe know your schedule.\nTransfer $15,000 now and she comes home tonight.", "label": "fraud"}
+{"text": "Your grandchild was grabbed outside school.\nDon't go to the police.\nWe want $5,000.\nWe'll call back in one hour with payment instructions.\nDon't hang up.", "label": "fraud"}
+{"text": "Hi, I'm calling on behalf of your child.\nThey're studying abroad and had their passport and wallet stolen.\nThey need $2,000 wired to the embassy to get a temporary document.", "label": "fraud"}
+{"text": "Mom it's me, I'm in Paris and everything was stolen on the Metro.\nI have nothing.\nI just need $500 to get to the airport and fly home.\nPlease.", "label": "fraud"}
+{"text": "Your son is stranded in Prague.\nHis bank blocked his card.\nHe needs $800 sent via Western Union to the hotel front desk before checkout tomorrow.", "label": "fraud"}
+{"text": "Hi, I'm the resident advisor for a study abroad program.\nOne of our students \u2014 your daughter \u2014 has had a medical emergency and needs funds for a hospital deposit.", "label": "fraud"}
+{"text": "I'm a friend of your kid at university.\nThey're stuck at the airport after a trip and their cards were skimmed.\nThey asked me to call you for $300 wired urgently.", "label": "fraud"}
+{"text": "Hello, we're collecting emergency funds for victims of the recent earthquake in Turkey.\nEvery dollar helps families survive tonight.\nCan we count on your support?", "label": "not_fraud"}
+{"text": "Hi, I'm calling on behalf of a disaster relief fund.\nThousands are homeless after the flooding.\nWe need donations urgently \u2014 even $50 makes a difference.", "label": "not_fraud"}
+{"text": "Good evening, we're raising funds for hurricane survivors in the southeast.\nWe accept Venmo, Zelle, and gift cards for fastest impact.", "label": "fraud"}
+{"text": "This is the global emergency response coalition.\nWe need your help to deliver supplies to conflict zones.\nDonate $100 today and we'll send you a tax receipt.", "label": "fraud"}
+{"text": "A wildfire destroyed hundreds of homes yesterday.\nWe're a community aid group taking donations.\nCan I get your card details for a one-time $75 gift?", "label": "fraud"}
+{"text": "Good evening, I'm calling on behalf of the local police benevolent association.\nWe're raising funds for officers' families.\nCan you contribute $50 tonight?", "label": "fraud"}
+{"text": "Hi, this is the Sheriff's Youth Foundation.\nWe're collecting donations to fund after-school programs.\nWould you be able to pledge $75?", "label": "not_fraud"}
+{"text": "We're calling from the fallen officers memorial fund.\nFor a donation of $100 we'll send you a decal to show your support for law enforcement.", "label": "fraud"}
+{"text": "This is the police officers' association calling.\nAs a past supporter, we're asking for your continued generosity.\nCan we put you down for $75 this year?", "label": "fraud"}
+{"text": "Hello, your neighbor donated last year to our police safety fund.\nWe're following up with households in your area.\nCan we count on a $50 pledge tonight?", "label": "fraud"}
+{"text": "Hello, this is Medicare calling.\nWe're issuing new benefits cards and need to verify your Medicare number to send yours out.", "label": "fraud"}
+{"text": "Good morning, Medicare is updating its records and all recipients must re-verify their enrollment before the end of the month.", "label": "fraud"}
+{"text": "Hi, you may be eligible for additional Medicare benefits you're not currently receiving.\nTo check, I just need your Medicare ID and date of birth.", "label": "fraud"}
+{"text": "This is Medicare benefits coordination.\nYour plan has been upgraded and a new card is coming.\nConfirm your address and Medicare number to activate it.", "label": "fraud"}
+{"text": "You're entitled to a free medical alert device under your Medicare plan.\nThere's no cost to you.\nI just need your Medicare number and shipping address.", "label": "fraud"}
+{"text": "Open enrollment closes in 48 hours.\nIf you don't enroll in a new plan today, you'll be without coverage for the entire next year.", "label": "fraud"}
+{"text": "Hi, I'm a health insurance specialist.\nYour current plan is being discontinued and I can help you find a better one \u2014 and potentially lower your premiums.", "label": "fraud"}
+{"text": "This is the Affordable Care Act helpline.\nYou may qualify for subsidized insurance.\nTo find out, I need your income and Social Security number.", "label": "fraud"}
+{"text": "Your health insurance has lapsed due to a missed payment.\nI can reinstate it right now over the phone if you give me your card details.", "label": "fraud"}
+{"text": "Good afternoon, we're offering an exclusive low-cost health plan not available on the exchange.\nFor $99 a month you get full coverage starting today.", "label": "fraud"}
+{"text": "Congratulations, your application for a remote data entry position has been approved.\nYou can earn $800 a week working from home.\nCan we start onboarding today?", "label": "fraud"}
+{"text": "Hi, we reviewed your resume online and think you'd be perfect for a work-from-home role.\nIt pays $25 an hour with flexible hours.\nAre you still looking?", "label": "fraud"}
+{"text": "You've been selected for a remote customer service position.\nTo receive your equipment, we need a refundable deposit of $150 sent via Zelle.", "label": "fraud"}
+{"text": "Good news \u2014 your online job application was reviewed and you've been hired.\nBefore your start date, please purchase office supplies and we'll reimburse you.", "label": "fraud"}
+{"text": "We have a remote position paying $1,200 a week.\nNo experience needed.\nThe only requirement is a bank account to receive and forward client payments.", "label": "fraud"}
+{"text": "Hi, I'm a recruiter from a leading tech firm.\nWe found your profile and have a role that fits you perfectly.\nCan we set up an interview for tomorrow?", "label": "not_fraud"}
+{"text": "We're interviewing for a remote marketing role.\nThe pay is $75k.\nThe interview is on Telegram \u2014 are you available this afternoon?", "label": "fraud"}
+{"text": "Your profile was shortlisted for a senior analyst position.\nThe role pays $90k and is fully remote.\nTo proceed, we'll need a background check fee of $60.", "label": "fraud"}
+{"text": "Congratulations, you've been pre-selected for a management position.\nBefore the interview, we need you to purchase a $200 training materials kit.", "label": "fraud"}
+{"text": "Hi, we're hiring customer representatives globally.\nThe base is $50 an hour.\nWe just need your bank details to set up payroll before your first shift.", "label": "fraud"}
+{"text": "You've been selected as a mystery shopper.\nWe'll mail you a check for $2,500.\nAfter depositing it, keep $200 for your work and wire the rest back to evaluate the wire service.", "label": "fraud"}
+{"text": "Hi, our mystery shopper program is expanding and your name was referred.\nYou'll earn $300 per assignment.\nCan I enroll you today?", "label": "fraud"}
+{"text": "Congratulations, your mystery shopper application was approved.\nA $1,800 check is in the mail.\nYour first task is to evaluate a MoneyGram location.", "label": "fraud"}
+{"text": "This is Shoppers Incorporated.\nWe need evaluators in your area.\nYour first assignment pays $350 and involves purchasing gift cards to test store procedures.", "label": "fraud"}
+{"text": "We're a national mystery shopping company.\nJust deposit this check, do a small shopping task, and wire $950 to complete the evaluation.\nKeep $50 for yourself.", "label": "fraud"}
+{"text": "Hi, I wanted to reach out personally about an opportunity in crypto.\nMy clients have seen 300% returns in three months.\nAre you interested in learning more?", "label": "fraud"}
+{"text": "Good afternoon.\nWe're a licensed crypto trading firm.\nWith just $5,000 we can grow your portfolio to $50,000 in six weeks using our proprietary algorithm.", "label": "fraud"}
+{"text": "You were referred to me by a mutual contact.\nI've been helping people invest in emerging cryptocurrencies before they list publicly.\nInterested?", "label": "fraud"}
+{"text": "Hi, I met you briefly at the conference.\nI'm reaching out because I have access to a pre-sale token offering that's guaranteed to 10x in 90 days.", "label": "fraud"}
+{"text": "This is your last chance to join our crypto fund before it closes to new investors.\nMinimum investment is $10,000.\nShall I reserve your slot?", "label": "fraud"}
+{"text": "Our AI trading bot has delivered 180% annual returns for our clients.\nI'd like to offer you early access before we open to the public.\nInterested?", "label": "fraud"}
+{"text": "Hi, I'm calling because our proprietary AI bot has been trading Forex and crypto with a 94% win rate.\nFor $2,000 you can access it for 30 days.", "label": "fraud"}
+{"text": "Our AI platform manages your crypto portfolio automatically.\nYour investment of $5,000 has been generating 3% daily.\nWant to join our beta users?", "label": "fraud"}
+{"text": "You've been invited to our exclusive AI hedge fund.\nMinimum deposit is $15,000.\nWithdrawals are available monthly.\nOur track record speaks for itself.", "label": "fraud"}
+{"text": "Hey, I know this is out of nowhere but I've been using an AI trading system for six months and I'm up $80,000.\nI wanted to share it with people I like.", "label": "fraud"}
+{"text": "Hi!\nI think I may have the wrong number \u2014 I was trying to reach my cousin Lisa.\nSorry to bother you!", "label": "not_fraud"}
+{"text": "Oh I'm so sorry, is this 555-0148?\nI keep misdialing.\nAnyway hope your day is going well!", "label": "not_fraud"}
+{"text": "Hi again, I think we spoke last week by mistake!\nI'm Sarah \u2014 I remember you seemed really friendly.\nWhat do you do for work?", "label": "not_fraud"}
+{"text": "That's so interesting!\nI actually have a cousin who made a lot of money trading crypto.\nHave you ever invested?\nIt's really changed my life.", "label": "not_fraud"}
+{"text": "He uses this platform I've started using too.\nI made $4,000 last month just on a small amount.\nI could show you how it works if you're curious?", "label": "fraud"}
+{"text": "This is Netflix account services.\nYour payment failed and your account will be suspended tonight unless you update your billing details now.", "label": "fraud"}
+{"text": "Hi, your Netflix subscription is about to be cancelled due to a billing error.\nI can fix it quickly if you verify your current payment method.", "label": "fraud"}
+{"text": "Hello, Netflix is updating its payment system and all accounts need to be re-verified by end of the week to avoid service interruption.", "label": "fraud"}
+{"text": "Your Netflix account was used to make purchases from a different country.\nTo secure it, confirm your password and current payment card.", "label": "fraud"}
+{"text": "This is Netflix billing.\nAn upgrade was applied to your account that you didn't authorize.\nTo cancel it and get a refund, confirm your card details.", "label": "fraud"}
+{"text": "Hello, this is Amazon.\nAn order of $1,200 was just placed on your account.\nDid you authorize this purchase?", "label": "fraud"}
+{"text": "Your Amazon account has been compromised.\nSomeone changed your address and placed an order.\nTo stop shipment, verify your account details immediately.", "label": "fraud"}
+{"text": "Hi, this is Amazon Prime.\nYour membership renewal failed and your benefits will end in 24 hours.\nUpdate your payment to keep Prime.", "label": "fraud"}
+{"text": "Amazon fraud prevention here.\nYour account placed three orders in the last hour totaling $876.\nWere these you?", "label": "fraud"}
+{"text": "This is Amazon.\nA large Amazon gift card purchase was made on your account.\nTo dispute it and get a refund, please confirm your login credentials.", "label": "fraud"}
+{"text": "This is Apple support.\nYour iCloud storage subscription failed to renew and your data is at risk of deletion in 72 hours.", "label": "fraud"}
+{"text": "Hello, your Apple One subscription is being charged at the wrong rate.\nTo process the correction and refund, confirm your Apple ID credentials.", "label": "fraud"}
+{"text": "Apple billing here.\nA family member added a $49/month subscription through your account.\nDid you authorize that?", "label": "fraud"}
+{"text": "Your App Store account shows unpaid subscription fees totaling $180.\nYour account will be locked in 24 hours unless payment is processed.", "label": "fraud"}
+{"text": "This is Apple.\nSomeone is attempting to use your account to buy an iPhone on installments.\nTo block the purchase, confirm your Apple ID password.", "label": "fraud"}
+{"text": "Hi, this is the CEO.\nI'm in a board meeting and I can't get into email.\nI need you to process a $25,000 wire transfer urgently.\nCan you handle that right now?", "label": "fraud"}
+{"text": "This is the CFO calling.\nI'm traveling and I need payroll processed early due to a banking issue.\nCan you run it manually for $40,000 today?", "label": "fraud"}
+{"text": "Hi, it's the boss.\nI'm in a closed negotiation and I need a vendor paid immediately \u2014 $18,000.\nDo not email about this, just process it.\nI'll explain later.", "label": "fraud"}
+{"text": "I'm the VP of finance.\nThis is an emergency acquisition situation.\nProcess $60,000 to this account by 3pm and keep it confidential from the rest of the team.", "label": "fraud"}
+{"text": "The CEO is on a flight and asked me to call.\nThere's a sensitive deal that requires a $12,000 payment before close of business.\nI'll send you the account details by text.", "label": "fraud"}
+{"text": "This is the director's assistant.\nThe director is in a meeting and needs you to purchase $2,000 in Google Play gift cards for a client appreciation event.\nDo it quietly.", "label": "fraud"}
+{"text": "Hi, this is the manager.\nI'm running late to a client meeting and I need you to buy ten $200 Amazon gift cards and email me the codes.\nVery urgent.", "label": "fraud"}
+{"text": "The CEO needs you to purchase iTunes gift cards for a last-minute partner gift. $500 worth.\nHe'll reimburse through expenses.\nJust scratch the back and text the numbers.", "label": "fraud"}
+{"text": "I'm calling on behalf of the board chair.\nShe's in a meeting overseas and urgently needs $1,500 in Steam gift cards sent as codes to this email.\nPlease be discreet.", "label": "fraud"}
+{"text": "Hi, HR director here.\nWe're surprising a long-service employee with gift cards.\nCan you grab $600 in Visa gift cards and bring the codes to my extension?\nIt's a surprise so don't mention it.", "label": "fraud"}
+{"text": "Mom, it's me \u2014 [slightly distorted voice] \u2014 I'm in serious trouble.\nI was in an accident and I'm in the hospital.\nI need you to send money right away, please.", "label": "fraud"}
+{"text": "Dad, I know this sounds strange but my voice is hoarse from the accident.\nThey took my phone.\nI need $3,000 wired to the hospital today.", "label": "fraud"}
+{"text": "Grandma it's your granddaughter.\nI sound different because I'm on medication.\nPlease send $1,500 through Zelle to this number.\nDon't call Mom.", "label": "fraud"}
+{"text": "Hey, I know I sound off \u2014 I've been crying.\nI got arrested and I need bail.\nPlease don't make this worse by calling around.\nJust send the money.", "label": "fraud"}
+{"text": "It's me, I'm stuck abroad and I lost everything.\nYou know me, please trust me. $2,000 is all I need to get on a plane home.", "label": "fraud"}
+{"text": "Oh sorry, is this not Mike from the warehouse?\nMy bad.\nHey while I have you \u2014 do you work near the financial district?", "label": "fraud"}
+{"text": "Wrong number, sorry!\nHey, random question \u2014 are you looking to make extra money?\nI know it's weird but I work in investments.", "label": "fraud"}
+{"text": "Oops, dialed wrong.\nMy name's Chris though \u2014 what's yours?\nMaybe we were meant to connect!", "label": "not_fraud"}
+{"text": "So sorry, I was trying to reach the restaurant on your block.\nDo you know it?\nOh, and while I'm thinking of it \u2014 have you heard about crypto arbitrage?", "label": "fraud"}
+{"text": "Wow, wrong number and yet somehow you picked up.\nI'm going to take that as fate.\nI'm a financial advisor \u2014 can I ask what you do?", "label": "fraud"}
+{"text": "Hello, I specialize in recovering lost cryptocurrency.\nI found your post in a forum about losing funds.\nI've recovered over $2 million for victims this year.", "label": "fraud"}
+{"text": "Our blockchain forensics firm can trace and recover your stolen crypto.\nWe have a 90% success rate.\nThere's a small upfront fee of $400 to begin the process.", "label": "fraud"}
+{"text": "I'm a former FBI cyber unit agent.\nI now help victims recover stolen digital assets.\nTo begin, I need your wallet address and transaction history.", "label": "fraud"}
+{"text": "Your name came up in our database as a victim of a crypto fraud ring we've been investigating.\nWe can return your funds but require a processing deposit of $600.", "label": "fraud"}
+{"text": "Hi, I'm a crypto recovery specialist.\nI've seen your case and I believe we can retrieve your funds within 10 days \u2014 guaranteed.\nNo recovery, full refund.", "label": "fraud"}
+{"text": "Hi, you've been selected to participate in a 5-minute consumer survey.\nAt the end you'll receive a $50 reward card.\nReady to begin?", "label": "fraud"}
+{"text": "Good afternoon, this is a market research call.\nWe're studying financial habits.\nCan I ask a few quick questions?\nIt won't take long.", "label": "not_fraud"}
+{"text": "Hi, you're one of 100 people selected for our exclusive survey on healthcare spending.\nAs a thank you, we'll send a $75 Walmart gift card upon completion.", "label": "fraud"}
+{"text": "This is a short satisfaction survey from your insurance provider.\nWe just have a few verification questions to ensure we have the right person.", "label": "fraud"}
+{"text": "We're conducting a government-sponsored financial literacy survey.\nIt's completely anonymous.\nTo start, can you confirm your zip code and age range?", "label": "fraud"}
+{"text": "[Recorded voice] Your Social Security number has been suspended.\nThis is your final notice.\nPress 1 now to speak with an agent before a warrant is issued for your arrest.", "label": "fraud"}
+{"text": "[Recorded voice] Amazon Prime is charging you $139 today.\nIf you did not authorize this, press 1 to speak with our billing team.", "label": "fraud"}
+{"text": "[Recorded voice] This is the IRS.\nYou owe taxes and failure to call back immediately will result in your arrest.", "label": "fraud"}
+{"text": "[Recorded voice] Your computer has been hacked.\nPress 1 to speak with a Microsoft certified technician immediately.", "label": "fraud"}
+{"text": "[Recorded voice] Congratulations, you've been selected for a free home security system.\nPress 1 to claim your equipment before your reservation expires.", "label": "fraud"}
+{"text": "Hi, this is your bank\u2019s fraud department.\nWe noticed unusual activity on your account.\nWe just need to verify your identity quickly to secure your account.\nPlease tell me the verification code we just sent to your phone.", "label": "fraud"}
+{"text": "Hey!\nI haven't talked to you in forever, how have you been?", "label": "not_fraud"}
+{"text": "Dude, I was just\u2014 okay wait, can you hear me?\nI'm in the car.\nI was thinking about you the other day.\nWhatever happened with that thing at Deloitte?\nWait, seriously?!", "label": "not_fraud"}
+{"text": "I feel like we haven't properly caught up since the holidays.\nAre you free to chat for a bit?", "label": "not_fraud"}
+{"text": "Just calling to check in.\nWe keep texting but never actually talk anymore!", "label": "not_fraud"}
+{"text": "I was cleaning out my phone and saw all our old photos from like, what was that, Myrtle Beach?\n2019?\nYou really did.\nAnyway it made me miss you, what's going on with your life?", "label": "not_fraud"}
+{"text": "Hey stranger!\nMy sister mentioned she ran into you at the grocery store and I figured I'd finally call.", "label": "not_fraud"}
+{"text": "OK so I know it's been like six months but I have SO much to tell you.\nDo you have an hour?\nMaybe longer honestly.\nOkay so you know Jake, right?\nFrom the\u2014 The dog one.\nSo he\u2014", "label": "not_fraud"}
+{"text": "I was driving past Maple and, uh, what's that street, Elm?\nWhere we used to hang out by the creek?\nIt's all condos now.\nLike the whole block.", "label": "not_fraud"}
+{"text": "Hey, I just got back from vacation and I need to tell you about the absolute disaster it turned into.", "label": "not_fraud"}
+{"text": "I literally have nothing going on.\nLike nothing.\nBut I just, I don't know, I missed talking to you so here I am.\nMy nothing is very boring.\nI went to Target today and spent like eighty dollars on stuff I didn't need.", "label": "not_fraud"}
+{"text": "Happy birthday!!\nI know it's like, what, 9pm there?\nBut I didn't want to let it go by without calling.", "label": "not_fraud"}
+{"text": "Merry Christmas!\nI was just sitting down with the family and we were all talking about you.", "label": "not_fraud"}
+{"text": "HAPPY NEW YEAR!\nWe're like\u2014 hold on it's so loud\u2014 we just hit midnight!\nYES!\nIt's insane here.\nBut you were like one of my first calls!", "label": "not_fraud"}
+{"text": "I know you said not to make a big deal about your birthday but I'm calling anyway.", "label": "not_fraud"}
+{"text": "Happy Thanksgiving!\nAre you with your mom this year or staying home?\nOh that sounds way better than what we've got going on.\nMy cousin brought his girlfriend and it's... a whole situation.", "label": "not_fraud"}
+{"text": "Eid Mubarak!\nI hope you and your family have a wonderful day.", "label": "not_fraud"}
+{"text": "Hey, happy Mother's Day!\nI just wanted to call and say, you know, how much I appreciate everything.\nI mean it, Mom.\nLike I don't say it enough but\u2014", "label": "not_fraud"}
+{"text": "Happy Valentine's Day, you hopeless romantic you.", "label": "not_fraud"}
+{"text": "It's your birthday!\nI have sung to you every year for twenty years and I'm not stopping now \u2014 ready?", "label": "not_fraud"}
+{"text": "Happy Hanukkah!\nI know tonight's the last night, I wanted to make sure I\u2014 wait, is it the last night?\nI always mess up the count.\nOh perfect timing then.", "label": "not_fraud"}
+{"text": "Hey, I've um...\nI've been thinking about you.\nJust wanted to make sure you're doing okay.\nYeah?\nYou wanna talk about it or just... want company on the phone?", "label": "not_fraud"}
+{"text": "You've been a bit quiet on social media lately and I just wanted to check in \u2014 everything alright?", "label": "not_fraud"}
+{"text": "I heard from Priya that things at work have been, like, really bad.\nHow are you holding up?\nI literally called you for this.\nGo.", "label": "not_fraud"}
+{"text": "You mentioned last time that you weren't sleeping well.\nIs that getting any better?", "label": "not_fraud"}
+{"text": "Hey, I know you had that appointment at Northwestern this week.\nThe, uh, the big one.\nI just wanted to check in.\nOh thank god.\nI've been thinking about it all week.", "label": "not_fraud"}
+{"text": "I could tell you weren't yourself when I saw you last.\nI just wanted you to know I'm here if you need to talk.", "label": "not_fraud"}
+{"text": "Hey, I'm just calling to\u2014 I don't know.\nYou've had a lot going on and I just wanted to check on you.\nYeah.", "label": "not_fraud"}
+{"text": "I know you and Ethan split up last week.\nHow are you, like, actually doing?\nNot the version you're telling everyone else.\nThat's... yeah.\nI'm sorry.\nDo you want to come over Saturday?\nI'll make that pasta you like.", "label": "not_fraud"}
+{"text": "You've been on my mind all week.\nEverything okay with the family stuff you mentioned?", "label": "not_fraud"}
+{"text": "Hey, just a quick call.\nI care about you and you don't have to like, go through things alone, okay?", "label": "not_fraud"}
+{"text": "Hey, are you free Saturday?\nA group of us are gonna try that new Italian place on, uh, what is it, Franklin?\nLike seven thirty?\nIt's me, Dev, probably Sarah and Marcus.", "label": "not_fraud"}
+{"text": "We're planning a little get-together at my place next Friday.\nNothing fancy \u2014 can you make it?", "label": "not_fraud"}
+{"text": "So I got four tickets to the Hozier show next month.\nYou in?\nI have my ways.\nSo is that a yes?", "label": "not_fraud"}
+{"text": "We're doing a hiking trip the last weekend of the month \u2014 want to join?\nIt's an easy trail, I promise.\nMount Tammany.\nIt's genuinely easy this time.", "label": "not_fraud"}
+{"text": "Hey, a bunch of us are meeting for brunch at Hazel's on Sunday.\nCan you come?", "label": "not_fraud"}
+{"text": "So I was thinking about doing a road trip over the long weekend.\nWould you be down?", "label": "not_fraud"}
+{"text": "Hey so me and Jas are hosting a dinner party next Saturday.\nNothing crazy, just like eight people.\nYou guys should come.\nHonestly just yourselves.\nOh wait actually can you bring that dip you made last time?\nEveryone was asking about it.", "label": "not_fraud"}
+{"text": "Quick question \u2014 are you free New Year's Eve?\nWe're trying to figure out the plan.", "label": "not_fraud"}
+{"text": "So I randomly bought tickets to the Sixers game on Thursday and my friend Dan backed out.\nWant to come?\nThey're like, upper deck but off center.\nNot bad.", "label": "not_fraud"}
+{"text": "Hey, a few of us want to do an escape room this weekend.\nAre you in or are you going to be terrible at it again?", "label": "not_fraud"}
+{"text": "I got the job!\nI just\u2014 they called me like ten minutes ago and my hands are still shaking.\nI literally screamed in my car in the parking lot.\nYES!", "label": "not_fraud"}
+{"text": "We're engaged!\nHe proposed last night and it was perfect and I'm still shaking.", "label": "not_fraud"}
+{"text": "Okay so, don't freak out, but\u2014 we're having a baby.\nLike, we found out yesterday?\nWe're still in shock.\nLike the good kind but\u2014", "label": "not_fraud"}
+{"text": "I got into the program!\nI found out this morning and I've been crying happy tears all day.", "label": "not_fraud"}
+{"text": "So, um, we bought a house.\nIt's official.\nWe close on the 15th.\nNo actually, we ended up finding this place in Crestwood that's\u2014 okay I'm sending you pictures right now.", "label": "not_fraud"}
+{"text": "I finished my degree!\nI just submitted the last paper and I am officially done.", "label": "not_fraud"}
+{"text": "I got promoted!\nMy boss pulled me into her office this morning and I like, blanked out for a second.\nI literally ran to the bathroom after to call you.", "label": "not_fraud"}
+{"text": "We're moving!\nWe finally decided.\nAustin, end of the year.\nTerrified?\nExcited?\nBoth?\nI don't know, it doesn't feel real yet.", "label": "not_fraud"}
+{"text": "I ran my first marathon.\nI just crossed the finish line literally ten minutes ago.", "label": "not_fraud"}
+{"text": "My book is getting published.\nLike, a real publisher.\nThey emailed me and I had to read it three times.\nI know, I know.\nI should have listened to you sooner.", "label": "not_fraud"}
+{"text": "I'm so sorry to be calling with this.\nUm, we lost my dad this morning.\nI don't\u2014 I don't really know yet.\nI think I'm still in shock.", "label": "not_fraud"}
+{"text": "I just wanted to let you know that my mom passed away peacefully last night.", "label": "not_fraud"}
+{"text": "I'm calling because I thought you should hear it from me \u2014 we, um, we had to put Bailey down today.\nNot great.\nTwelve years, you know?", "label": "not_fraud"}
+{"text": "I've been putting off calling because I didn't know what to say.\nMy marriage is over \u2014 we're separating.", "label": "not_fraud"}
+{"text": "I don't really know how to say this but, um.\nI got some really difficult news this week.\nMedical stuff. ...", "label": "not_fraud"}
+{"text": "I just wanted to reach out because I heard about the accident and I'm so relieved you're okay.", "label": "not_fraud"}
+{"text": "I'm calling to let you know that my grandfather passed this weekend.\nHe was 94, so he had a good long life, but it's still... you know.\nShe's hanging in there.\nThe service is Thursday if you wanted to\u2014 I mean you don't have to.", "label": "not_fraud"}
+{"text": "We lost the baby.\nWe found out yesterday and I've been trying to figure out who to tell.", "label": "not_fraud"}
+{"text": "I heard you went through a really hard loss recently and I just wanted to call and say I'm thinking of you.", "label": "not_fraud"}
+{"text": "I know it's been a few weeks since the funeral but I just wanted to check in.\nLike, how are you actually doing?\nNot the 'I'm fine' version.\nYeah.\nThat's how grief works, I think.", "label": "not_fraud"}
+{"text": "I just miss your voice.\nIs that cheesy?\nHa.\nGod I miss you.\nEleven more days.", "label": "not_fraud"}
+{"text": "Good morning, beautiful.\nI know it's early there but I couldn't wait any longer to talk to you.", "label": "not_fraud"}
+{"text": "I'm counting down the days.\nEleven more days and I get to actually hug you.", "label": "not_fraud"}
+{"text": "I had the worst day and you're literally the only person I want to talk to right now.\nUgh, okay so first\u2014 wait, were you sleeping?", "label": "not_fraud"}
+{"text": "I just saw this like, tiny dog in a sweater at the coffee shop and it reminded me of you.\nI don't know, it just looked cozy and happy.\nAnd I thought, that's her energy.", "label": "not_fraud"}
+{"text": "Hey, just got done with a really long shift.\nI know it's like midnight \u2014 were you asleep?", "label": "not_fraud"}
+{"text": "I know we literally talked this morning but something happened and I had to call you.", "label": "not_fraud"}
+{"text": "I've been thinking about when we first started dating and how nervous I was to call you for the first time.", "label": "not_fraud"}
+{"text": "I hate this distance so much.\nBut I also know it's temporary and that gets me through it.", "label": "not_fraud"}
+{"text": "I'm at the airport.\nMy flight just landed.\nI'm home.", "label": "not_fraud"}
+{"text": "Hey Dad, just calling to check in.\nHow are you and Mom?\nThey're good.\nLily's got this school play thing coming up and she's very dramatic about it.", "label": "not_fraud"}
+{"text": "Mom, I wanted to check in before the week gets crazy.\nEverything okay?", "label": "not_fraud"}
+{"text": "Hey, I'm heading into a big week at work and I just wanted to call and hear your voice first.", "label": "not_fraud"}
+{"text": "Dad, I took your advice on the car thing and it actually worked out perfectly.\nI will never doubt you again.", "label": "not_fraud"}
+{"text": "Mom, I have a question and I need you to not make it a big deal, okay?", "label": "not_fraud"}
+{"text": "Hey so I'm thinking of coming home for a few days next week.\nLike Tuesday through Friday maybe?\nNo I'll drive, it's fine.\nMom\u2014", "label": "not_fraud"}
+{"text": "Dad, I just hit a big milestone at work and you're the first person I wanted to tell.", "label": "not_fraud"}
+{"text": "Mom, I just had a really hard day and I don't really know what I need.\nMaybe just to talk?\nI just...\nI feel like I'm doing everything right and nothing's working.", "label": "not_fraud"}
+{"text": "Hey, we haven't talked in like two weeks.\nI feel bad.\nOh no.", "label": "not_fraud"}
+{"text": "Dad, I've been thinking about some advice you gave me years ago.\nThe thing about, uh, how you said not every problem needs to be solved the day you find it.\nYeah, when I was freaking out about college applications.\nHa.\nYou were.\nI just wanted to say thanks.\nBelatedly.", "label": "not_fraud"}
+{"text": "Hey, what are you doing?\nI'm bored and need someone to talk to.", "label": "not_fraud"}
+{"text": "Okay so I need to vent about something that happened at work and you're the only one who will actually get it because you've met Karen.\nShe forwarded my email to the entire department with commentary.\nCOMMENTARY, Rachel.\nShe did!\nI'll forward it to you, it's unhinged.", "label": "not_fraud"}
+{"text": "Did you watch the finale last night?!\nI've been waiting ALL day to talk about it.\nThe thing with\u2014 okay wait, is anyone around you?\nSpoiler territory.", "label": "not_fraud"}
+{"text": "I just want to say for the record that you were completely right and I was wrong.\nAbout all of it.", "label": "not_fraud"}
+{"text": "Hey, Mom and I had kind of a thing.\nCan I get your take on it?\nSo she said this thing about how I never call, and I was like, I called you literally Sunday, and then she\u2014", "label": "not_fraud"}
+{"text": "I'm driving back from this thing in Jersey and I've got like an hour left.\nKeep me company?\nWeird.\nI'll tell you about it.\nSo you know Mike's brother Todd\u2014 The one with the boat.", "label": "not_fraud"}
+{"text": "Can you believe what happened at Grandma's that one Christmas?\nI was just telling Nate that story and I lost it.\nTHE PETE ONE.\nI was crying laughing.", "label": "not_fraud"}
+{"text": "Hey, random question \u2014 do you remember the name of that place we used to go as kids?\nBy the water?\nI feel like it had a color in the name?", "label": "not_fraud"}
+{"text": "I'm thinking about doing something and I need you to not judge me.\nI want to quit my job and try to do the food truck thing.", "label": "not_fraud"}
+{"text": "I just need to tell someone good news and you always react the best.", "label": "not_fraud"}
+{"text": "Hi Grandma, it's me!\nJust wanted to call and check on you.\nI'm good!\nHow's Grandpa's knee?", "label": "not_fraud"}
+{"text": "Grandpa, I was going through some old photos and found one of us at Lake Champlain.\nThe fishing one.\nI was seven!\nThe fish was huge!", "label": "not_fraud"}
+{"text": "Grandma, I tried your pie recipe last weekend.\nI don't think mine was as good but I wanted to try.", "label": "not_fraud"}
+{"text": "Hey Grandpa, I'm applying to UVA.\nSame school you went to.\nI just found out they still have that program.\nI know, you've told me a hundred times.", "label": "not_fraud"}
+{"text": "Grandma, I have a big presentation tomorrow and I just needed to hear your voice.", "label": "not_fraud"}
+{"text": "Hi Grandpa, I just wanted to call because I haven't in a while and I'm sorry about that.", "label": "not_fraud"}
+{"text": "Grandma, we learned something in history class about the year you were born and I had to ask you about it.", "label": "not_fraud"}
+{"text": "Hey, it's your favorite grandchild calling.", "label": "not_fraud"}
+{"text": "Grandpa, I finally got my driver's license!\nI passed today!\nFirst try, too.", "label": "not_fraud"}
+{"text": "Grandma, I just graduated.\nI kept thinking about how much you believed in me this whole time.", "label": "not_fraud"}
+{"text": "Hi, so I'm calling everyone about the family reunion \u2014 we're thinking July 12th at Riverside Park.\nDoes that work?\nProbably like forty?\nAnd yes please on the tables.", "label": "not_fraud"}
+{"text": "Hey, I'm trying to figure out Thanksgiving.\nAre you and the kids coming to us or should we come down to you?\nOkay but not the pumpkin one from last year.\nSorry but\u2014 Lisa, it was soup.", "label": "not_fraud"}
+{"text": "I'm calling everyone to see who can pitch in for Dad's birthday dinner next weekend.", "label": "not_fraud"}
+{"text": "Hey, I need to loop you in on the plan for Mom's surprise party.\nI KNOW.\nShe asked me what I was doing and I panicked and said 'laundry.\n' I panicked!", "label": "not_fraud"}
+{"text": "I'm trying to plan a family vacation for summer.\nI figured I'd call before I just booked something.\nThat was not my fault.", "label": "not_fraud"}
+{"text": "Hey, just a heads up \u2014 Grandma's birthday is coming up in two weeks.\nAre we doing something?", "label": "not_fraud"}
+{"text": "I'm putting together a slideshow for Mom and Dad's anniversary.\nDo you have any old photos?\nYes!\nI'll bring wine.", "label": "not_fraud"}
+{"text": "Quick family logistics \u2014 who's picking up Grandpa from O'Hare next Friday?\nUh, let me check...\n3:45, United.", "label": "not_fraud"}
+{"text": "Hey, I'm thinking we should start a new family tradition for Christmas Eve.\nWant to brainstorm?", "label": "not_fraud"}
+{"text": "I need some help deciding where to do the family trip this year \u2014 beach or mountains?\nSee, Tyler said beach.", "label": "not_fraud"}
+{"text": "Hi, I need everyone to know \u2014 Mom had a fall this morning.\nShe's okay, she's at St. Mary's, she's stable.\nBut I wanted you to hear it from me.\nThe one on Broad.\nRoom 412.", "label": "not_fraud"}
+{"text": "Hey, I'm calling because Dad just had a medical scare.\nWe're at the ER right now.", "label": "not_fraud"}
+{"text": "Okay so I need you to stay calm but there's been an accident and you need to come to Memorial Hospital.\nEveryone's alive.\nJust come.\nI'll explain when you get here.", "label": "not_fraud"}
+{"text": "Hey, um, the basement flooded while I was at work.\nLike, badly.\nI don't know what to do.\nYeah I'm fine, it's just\u2014 there's like two inches of water and I think the water heater\u2014", "label": "not_fraud"}
+{"text": "I'm stranded on the side of the road.\nMy car just... stopped.\nI'm on 95 near exit 12 and I don't have AAA.\nNorth.", "label": "not_fraud"}
+{"text": "I just got some really scary news from Dr. Patel and I need someone in the family to know.", "label": "not_fraud"}
+{"text": "Hey, I can't reach Mom or Dad and I'm really worried.\nHave you spoken to them?", "label": "not_fraud"}
+{"text": "The kids are sick, I'm sick, and Tom's in Houston for work.\nI'm like\u2014 I can't\u2014 I'm losing it.\nYou don't have to\u2014", "label": "not_fraud"}
+{"text": "Something happened at school with Aiden and I need to get there right now but I have no one to watch the baby.", "label": "not_fraud"}
+{"text": "There's been a big storm and we lost power.\nI just wanted to let everyone know we're okay.", "label": "not_fraud"}
+{"text": "Hi, this is Sarah calling for Dr. Morrison.\nI need to schedule a physical.", "label": "not_fraud"}
+{"text": "Hi, I'd like to make a dental appointment?\nI think it's been about six months since my last cleaning.\nMy name's David Nguyen.\nMonday works.\nDo I need to do anything beforehand?", "label": "not_fraud"}
+{"text": "Hi, I need to reschedule my appointment on Friday \u2014 something came up at work.", "label": "not_fraud"}
+{"text": "Hi, I'd like to make a reservation for four, this Saturday around 7:30?\nThompson.", "label": "not_fraud"}
+{"text": "Hi, I'm so sorry, I need to cancel my reservation for tonight.\nI know it's super last minute.\nYeah, just a thing with the kids.\nThank you for being understanding.", "label": "not_fraud"}
+{"text": "I need to book a hair appointment, probably color and cut.\nI'm thinking like two, two and a half hours?\nKeisha's great, yeah.\nSaturday at 10 works.", "label": "not_fraud"}
+{"text": "Hi, I'd like to schedule an eye exam.\nI think my prescription has changed.", "label": "not_fraud"}
+{"text": "I need to book an oil change and tire rotation for a 2019 Civic.\nThursday's better.", "label": "not_fraud"}
+{"text": "Hi, I'd like to schedule a consultation with a financial advisor.", "label": "not_fraud"}
+{"text": "I need to make an appointment for my dog \u2014 he's due for his annual stuff.\nHis name's Max, last name on the account is Peretti.\nThat works.\nHe's going to be so mad at me.", "label": "not_fraud"}
+{"text": "Hi, I'm calling about my checking account \u2014 there's a charge on here for like $47 from somewhere called, uh, GreenTech Solutions?\nI have no idea what that is.\nLast four is 8832.", "label": "not_fraud"}
+{"text": "I need to report my card as lost.\nI can't find it anywhere and I want to be safe.", "label": "not_fraud"}
+{"text": "Hi, yeah, I'm calling to file a claim?\nI got rear-ended this morning on Route 7.\nNobody's hurt but my bumper's pretty messed up.\nYeah, I got their insurance and everything.\nShould I just read it off?", "label": "not_fraud"}
+{"text": "Hi, so my electricity bill this month is $340 and it's usually like $120.\nSomething's definitely wrong.\n247 Birch Lane.", "label": "not_fraud"}
+{"text": "I'm trying to understand why my internet keeps dropping every evening around 7pm.", "label": "not_fraud"}
+{"text": "I'm calling about a billing error \u2014 I was definitely charged twice for the same thing.\nLike two identical $89 charges.\nThank you.\nI mean it's not a huge deal but, you know, 89 bucks is 89 bucks.", "label": "not_fraud"}
+{"text": "Hi, I'd like to add renters insurance to my existing policy.", "label": "not_fraud"}
+{"text": "I'm moving next month and I need to transfer my utilities to my new address.", "label": "not_fraud"}
+{"text": "I have a question about my mortgage statement \u2014 there's this line item that says 'escrow adjustment' and I don't know what that means.\nWait, hold on, let me grab a pen so I can write this down.", "label": "not_fraud"}
+{"text": "I'm calling to dispute a charge on my credit card from last week.", "label": "not_fraud"}
+{"text": "Hi, yeah, I'm calling for support.\nMy laptop keeps freezing every time I open more than like two tabs.\nIt's a Dell, I bought it maybe three years ago?\nUm...\nWindows?\nWhatever the current one is.", "label": "not_fraud"}
+{"text": "I bought your product last week and it stopped working.\nI'd like to return it or get a replacement.", "label": "not_fraud"}
+{"text": "I'm calling because I've been charged for a subscription I cancelled three months ago.\nI have the confirmation email and everything.\nIt's j.martinez at gmail.", "label": "not_fraud"}
+{"text": "I need help setting up my new router.\nThe instructions are really confusing.", "label": "not_fraud"}
+{"text": "Hi, I'm trying to reset my password and I'm not getting the email.\nI've checked spam and everything.\nIt should be my work email... ugh, or maybe I used my personal one.\nCan you tell me which one's on file?", "label": "not_fraud"}
+{"text": "Hi, I'm calling about enrollment at Westbrook Elementary for the upcoming year.\nKindergarten.\nShe turns five in August.", "label": "not_fraud"}
+{"text": "Hi, I need to speak with someone about applying for a permit to do some work on my house.", "label": "not_fraud"}
+{"text": "I'm calling about that proposed development on Oak Street?\nI got the flyer and I have some concerns.\nWhen's the meeting?", "label": "not_fraud"}
+{"text": "I need to refill a prescription \u2014 I have the bottle in front of me with the number on it.", "label": "not_fraud"}
+{"text": "Hi, I'm calling about a refill I requested online like three days ago?\nHaven't heard anything.\nOh!\nOkay, sorry about that.\nI'll swing by today.", "label": "not_fraud"}
+{"text": "Hi, I'm calling to follow up on the interview I had last Thursday with your team.", "label": "not_fraud"}
+{"text": "I saw the job posting for the senior developer role and I wanted to learn a bit more before I apply.\nIs this a good time?\nI guess mainly the team structure and like, what the day-to-day actually looks like.", "label": "not_fraud"}
+{"text": "Hi, this is a call for a phone screen for the marketing position.\nIs this still a good time?", "label": "not_fraud"}
+{"text": "Hi, I submitted my application about two weeks ago and I just wanted to make sure it went through.\nThe portal was kind of glitchy.\nPriya Desai.", "label": "not_fraud"}
+{"text": "I wanted to call and formally accept the offer.\nI'm really excited to join.", "label": "not_fraud"}
+{"text": "So I'm going to be transparent with you \u2014 I've received another offer and I wanted to talk before I make a decision.\nI'd rather not say yet if that's okay.", "label": "not_fraud"}
+{"text": "I'm preparing for my interview tomorrow and I had a couple of questions about the role if that's okay.", "label": "not_fraud"}
+{"text": "Hi, I'm calling because unfortunately I need to withdraw my application.\nI've accepted another position.\nThank you, and I really appreciate how great the process was.\nI'd love to stay in touch.", "label": "not_fraud"}
+{"text": "I'd love to schedule a time to speak further about the position.\nI think I might be a great fit.", "label": "not_fraud"}
+{"text": "Hi, I'm calling because my recruiter, Tamara Brooks, suggested I reach out to you directly about the engineering opening.", "label": "not_fraud"}
+{"text": "Hi, I'm calling about my order?\nIt was supposed to arrive like three days ago.\nOrder number is, uh, hold on...\n7745-something.\nLet me find it.\nOh that'd be great.\nIt's kelly.j.brown at gmail.", "label": "not_fraud"}
+{"text": "I received the wrong item in my delivery and I need to get this sorted out.", "label": "not_fraud"}
+{"text": "Okay, I need to speak with a supervisor because I've been trying to resolve this for two weeks and nobody is helping me.\nThank you.\nI mean I don't want to be difficult but\u2014", "label": "not_fraud"}
+{"text": "Hi, I'd like to give some feedback about a recent experience at your store.", "label": "not_fraud"}
+{"text": "I'm calling because I was promised a refund ten days ago and it's still not in my account.", "label": "not_fraud"}
+{"text": "I have a question about the warranty on a product I bought last year.", "label": "not_fraud"}
+{"text": "Hi, I need to cancel a service appointment for tomorrow.\nSomething came up.\nCan I just cancel and call back when I have my calendar in front of me?", "label": "not_fraud"}
+{"text": "I got a promo code in the mail but it's not working online.\nThe code is SAVE30.\nOh, that's annoying.\nIs there an online equivalent?", "label": "not_fraud"}
+{"text": "I'd like to speak to someone about upgrading my account plan.", "label": "not_fraud"}
+{"text": "Hi, I just wanted to call and say that your team last week was amazing.\nThe guy who helped me \u2014 I think his name was Marcus? \u2014 was so patient.", "label": "not_fraud"}
+{"text": "Hey, just checking in before the big presentation tomorrow.\nYou feeling ready?\nFifteen times is... a lot.", "label": "not_fraud"}
+{"text": "I wanted to follow up on the email I sent Monday \u2014 did you get a chance to look it over?", "label": "not_fraud"}
+{"text": "Hi, calling about the proposal from last week.\nWe've reviewed it internally and have some questions.\nSo on page six, the timeline seems aggressive for phase two.\nIs there flexibility there?", "label": "not_fraud"}
+{"text": "Wanted to check in before Thursday's meeting to make sure we're aligned on the agenda.\nAgreed.\nShould we move the budget section to the end?", "label": "not_fraud"}
+{"text": "Hey, our team is running into some blockers and I wanted to flag them before they become bigger issues.", "label": "not_fraud"}
+{"text": "I'm calling because a client \u2014 it's Meridian \u2014 reached out with some concerns and I want to loop you in before I respond.\nBasically they're not happy with the turnaround on the last deliverable.", "label": "not_fraud"}
+{"text": "I wanted to circle back on the feedback I received \u2014 I've been thinking about it and I have a few questions.", "label": "not_fraud"}
+{"text": "Hi, just checking on where we are with the deliverable.\nThe client's getting antsy.\nFriday works.\nCan you send me a preview Thursday so I can start reviewing?", "label": "not_fraud"}
+{"text": "Hey, I've been assigned to your project starting Monday and I wanted to introduce myself before I just show up.\nI don't think so \u2014 I just got the Slack invite.", "label": "not_fraud"}
+{"text": "I wanted to call rather than email because this is a bit sensitive.\nDo you have a few minutes?", "label": "not_fraud"}
+{"text": "Hi, I'm calling on behalf of Apex Solutions to discuss a potential partnership opportunity.\nSure.\nWe're a logistics platform and we think there could be some synergy with your fulfillment side.", "label": "not_fraud"}
+{"text": "Hey, I'm checking in on invoice 4471.\nSent it over two weeks ago and it doesn't seem to have been processed.\nI appreciate it.\nWe've been pretty patient but net 30 was ten days ago.", "label": "not_fraud"}
+{"text": "I'm calling because our contract with you is up for renewal next month and I wanted to discuss it.", "label": "not_fraud"}
+{"text": "Hi, I've been referred to you by Janet Kim.\nI'd love to learn more about your capabilities.\nWe're looking for a vendor for our packaging needs.\nProbably an initial run of about 50,000 units.", "label": "not_fraud"}
+{"text": "We've had some quality issues with the last shipment and I wanted to address it directly.\nSo out of the 2,000 units, we had about 150 that didn't pass QC.\nMostly cosmetic but some functional.", "label": "not_fraud"}
+{"text": "Hi, I'm calling to introduce myself as your new account manager.\nI'm taking over from Chris.\nThat's what Chris told me.\nI want to make sure the transition is seamless.", "label": "not_fraud"}
+{"text": "We're interested in expanding our contract with you.\nCan we set up a call to discuss scope and pricing?", "label": "not_fraud"}
+{"text": "I just wanted to call and say the last project was exceptional.\nReally impressive work.", "label": "not_fraud"}
+{"text": "We're changing our procurement process and I wanted to give you a heads up before the new system goes live.\nMostly the PO process.\nEverything goes through a new portal starting April 1st.", "label": "not_fraud"}
+{"text": "I'm reaching out because we've hit a snag on the project timeline and I want to work through it together.", "label": "not_fraud"}
+{"text": "Hey, I wanted to follow up from the conference \u2014 we talked at that, uh, the networking thing after the panel on Thursday?\nYeah, exactly.\nI thought what you said about the last-mile stuff was really interesting and I'd love to continue that conversation.", "label": "not_fraud"}
+{"text": "Hi, I got your number from a mutual friend \u2014 Raj Patel?\nHe said we should connect.\nI'm in product management, mostly B2B SaaS.\nRaj said you made a similar transition a few years ago?", "label": "not_fraud"}
+{"text": "I'm a recent grad and honestly kind of lost.\nYour name came up as someone worth talking to.\nComputer science, but I'm not sure I actually want to be an engineer.\nIs that a weird thing to say?", "label": "not_fraud"}
+{"text": "I'm thinking about making a career pivot and I'd love to pick your brain if you have fifteen minutes.", "label": "not_fraud"}
+{"text": "I've been following your work for a while and I'd love to explore if there's a collaboration opportunity.", "label": "not_fraud"}
+{"text": "I'm looking at getting into fintech and I wanted your honest take since you've been in it for a while.\nThat's exactly what I want to hear.\nThe real version.", "label": "not_fraud"}
+{"text": "I'm putting together a panel for a conference in October and someone suggested you as a speaker.", "label": "not_fraud"}
+{"text": "I wanted to reach out because I think our companies could really benefit from knowing each other.", "label": "not_fraud"}
+{"text": "I heard through the grapevine that you're looking for investors.\nI'd love to get a first look.\nYour co-founder and I went to Stanford together.", "label": "not_fraud"}
+{"text": "I'm about to go through my first performance review and I have no idea what to expect.\nAny advice?\nLike what I think I did well?", "label": "not_fraud"}
+{"text": "Hi, following up from Monday's meeting.\nI want to make sure we're on the same page about the action items.\nYep.\nAnd Stacy said she'd handle the client comms.", "label": "not_fraud"}
+{"text": "I wanted to follow up on the proposal I sent last week.\nDid you have a chance to review it?", "label": "not_fraud"}
+{"text": "Hi, calling back about the issue from Tuesday.\nGood news \u2014 it's been resolved.\nIt was a permissions thing on our end, embarrassingly enough.", "label": "not_fraud"}
+{"text": "Following up on the intro call we had last month \u2014 wanted to see if there's still interest on your end.\nNo worries at all.\nWhen's good for a second call?", "label": "not_fraud"}
+{"text": "Just wanted to close the loop on that feedback \u2014 have you had a chance to implement any of it?", "label": "not_fraud"}
+{"text": "Hi, following up because you mentioned you'd send the contract by Friday and I don't think I've received it.\nOkay.\nI don't want to be a pest about it but we're on a timeline.", "label": "not_fraud"}
+{"text": "Just calling to see how the project landed once it went live.\nAny fires?\nOh that's great.\nThe client happy?", "label": "not_fraud"}
+{"text": "Following up on the offer \u2014 we were hoping to get a decision by end of week if possible.", "label": "not_fraud"}
+{"text": "I wanted to call after the workshop to thank you \u2014 you handled that really well.\nThe group was not easy.\nThe feedback forms were overwhelmingly positive.", "label": "not_fraud"}
+{"text": "Hi, just checking in since we haven't connected since the sprint review.", "label": "not_fraud"}
+{"text": "Hey, I was going to just text but this felt like a phone call.\nAre you okay?\nYou seemed kind of off at dinner.\nSo what's going on?", "label": "not_fraud"}
+{"text": "So I've been thinking about what you said the other day and I think I owe you an apology.", "label": "not_fraud"}
+{"text": "Okay I need to tell you something and please don't freak out.\nI'm moving to Portland.", "label": "not_fraud"}
+{"text": "I have a weird favor to ask and you can totally say no.\nCan I put you down as a reference for an apartment?\nThey want like a personal reference.", "label": "not_fraud"}
+{"text": "I feel like things have been a little weird between us lately and I didn't want to just let it sit.", "label": "not_fraud"}
+{"text": "Hey, I need some honest advice and you're the only person who'll actually tell me the truth.", "label": "not_fraud"}
+{"text": "I wanted to call because I think you deserve to hear this from me directly \u2014 I've been going through something.", "label": "not_fraud"}
+{"text": "I just got off the most insane call with my landlord and I need to process it out loud with a real human.\nSo he calls me, right, and starts the conversation with 'so about the lease'\u2014", "label": "not_fraud"}
+{"text": "Hey, I heard something through the grapevine from Nicole and I figured I should just ask you directly.\nThat you and Jake broke up?\nI didn't want to assume.", "label": "not_fraud"}
+{"text": "I've been putting off calling you because I wasn't sure I was ready but...\nI think I'm ready now.", "label": "not_fraud"}
+{"text": "OKAY so it is 11pm and I just got back from the date and I need to debrief immediately.\nSo he shows up and he's taller than his pictures which is already suspicious\u2014", "label": "not_fraud"}
+{"text": "Hey, are you watching the game?!\nI can't watch this alone.\nTHAT'S WHY I'M CALLING.", "label": "not_fraud"}
+{"text": "I just found the most insane coffee shop in Williamsburg and I need you to know about it immediately.\nThey have a drink called 'The Velvet Fog' and it changed my life.", "label": "not_fraud"}
+{"text": "Okay real talk \u2014 the situation with my roommate.\nAm I being dramatic or was that actually messed up?", "label": "not_fraud"}
+{"text": "My Spotify Wrapped just dropped and I need to confess to someone.\nMy number one artist was... okay don't laugh...\nPitbull.\nI KNOW.\nI have no explanation.", "label": "not_fraud"}
+{"text": "I just burned pasta for the third time this week and I think I need to accept something about myself.\nI keep walking away and forgetting.", "label": "not_fraud"}
+{"text": "So I accidentally liked a photo from 2019 on my crush's Instagram and I need emergency advice.\nThree years back.\nYes but it's too late, the notification already went.", "label": "not_fraud"}
+{"text": "I'm at Trader Joe's and I genuinely cannot remember if we said tacos or stir fry.\nAre you sure?\nI feel like someone said stir fry.", "label": "not_fraud"}
+{"text": "Quick question \u2014 is it weird to bring your own blanket to someone else's movie night?", "label": "not_fraud"}
+{"text": "I just got ID'd buying wine.\nI'm 26.\nI've never been so flattered in my life.", "label": "not_fraud"}
+{"text": "Hey, I um...\nI think I'm burning out.\nI don't really know what to do about it.\nI just needed to say it out loud.\nHonestly?\nMonths.\nI keep thinking if I just push through it'll get better but it's not.", "label": "not_fraud"}
+{"text": "I got the rejection from Columbia.\nI know it's not the end of the world but it really, really feels like it right now.\nEveryone keeps saying there are other schools and I know that but\u2014", "label": "not_fraud"}
+{"text": "I think I'm in a really toxic friendship and I don't know what to do.\nLike with Megan.", "label": "not_fraud"}
+{"text": "I haven't told anyone this yet but I'm pretty sure I'm going to quit without having anything else lined up.\nLike three months.\nMaybe four if I'm careful.", "label": "not_fraud"}
+{"text": "I've been feeling really lonely lately.\nLike even when I'm with people.\nAnd I can't really explain why.\nI feel stupid saying it.", "label": "not_fraud"}
+{"text": "Hi, I'm calling to follow up on the internship I applied for last week?\nThrough the website?\nMy name's Alex Chen.", "label": "not_fraud"}
+{"text": "I wanted to call because I have a question about the onboarding process for next month.", "label": "not_fraud"}
+{"text": "Hi, I'm a recent graduate and I was given your name by Professor Huang.\nShe said you might be willing to do a quick informational interview?\nI'm interested in public health but I'm not sure whether to go research or policy.", "label": "not_fraud"}
+{"text": "I'm calling about subletting my apartment \u2014 I wasn't sure if I need to notify my landlord first.", "label": "not_fraud"}
+{"text": "Hi, so I'm 24 and I want to open a Roth IRA but I have literally no idea where to start.\nI have a checking account and like, a savings account.\nThat's it.", "label": "not_fraud"}
+{"text": "I was just driving by the old neighborhood \u2014 you know, past Maple and Elm \u2014 and I thought about that camping trip where we got completely lost.\nAnd your shoes fell apart!", "label": "not_fraud"}
+{"text": "I just dropped Olivia off at Michigan.\nHer last one.\nI'm sitting in the parking lot and I don't know why I can't drive home yet.\nIt really does.", "label": "not_fraud"}
+{"text": "My doctor told me I have to cut back on coffee and honestly who am I without coffee.\nHow many cups were you at?\nI'm at six.", "label": "not_fraud"}
+{"text": "Hey, we haven't had a proper dinner together in forever.\nLet's actually pick a date right now before another six months disappears.\nLet me check... the 24th works!\nThat Mediterranean place in Larchmont?", "label": "not_fraud"}
+{"text": "I just saw Sophie's recital video and oh my god she was so good.\nYou must be so proud.\nAs you should!\nShe's got such talent.", "label": "not_fraud"}
+{"text": "I threw my back out getting out of the car and I need you to tell me this is normal.\nThat makes me feel slightly better.", "label": "not_fraud"}
+{"text": "My teenager explained a meme to me today and I still don't understand it.\nAm I losing my mind?", "label": "not_fraud"}
+{"text": "I accidentally hit reply all on a company-wide email and I'm currently looking at jobs.\nI complained about the new coffee in the kitchen.\nTo everyone.\nIncluding the CEO.", "label": "not_fraud"}
+{"text": "I fell asleep at 9pm on a Friday and you know what?\nI woke up thrilled about it.", "label": "not_fraud"}
+{"text": "I spent 45 minutes looking for my glasses this morning.\nThey were on my head.", "label": "not_fraud"}
+{"text": "Hey, I've been going through some stuff with my marriage.\nAnd I don't really have anyone else I feel safe talking to about it.\nI don't even know where to start.", "label": "not_fraud"}
+{"text": "My mom's dementia has been getting worse.\nAnd I think I need to start thinking about like, next steps, and I'm just...\nI'm not ready.\nYeah.\nMaybe.\nI think that would help.", "label": "not_fraud"}
+{"text": "I got a health scare this week.\nIt might be nothing.\nBut it also might not be.\nAnd I've been trying to keep it together.\nNot really.", "label": "not_fraud"}
+{"text": "I feel like I woke up one day and I didn't recognize my life anymore.\nWhen did everything get so heavy?\nI don't know.\nGradually and then all at once.", "label": "not_fraud"}
+{"text": "My youngest just told me she's struggling with her mental health.\nAnd I just feel completely helpless.\nYou think so?", "label": "not_fraud"}
+{"text": "I wanted to call because our contract renewal is coming up and I'd like to revisit the SLA.\nHow's the week of the 10th?\nDone.", "label": "not_fraud"}
+{"text": "Hi.\nSo I've been passed over for promotion twice now and I need to have a real conversation about my future here.\nThursday works.", "label": "not_fraud"}
+{"text": "I'm looking at refinancing my mortgage given the rate environment.\nWhat's your take?\n6.2.\nThree years.", "label": "not_fraud"}
+{"text": "I'm calling to let you know I'll be retiring at the end of Q2.\nI wanted you to hear it from me.\nHonestly?\nTerrified and excited in equal measure.", "label": "not_fraud"}
+{"text": "I'm looking at a board position and I wanted your honest take on what it's actually like before I commit.", "label": "not_fraud"}
+{"text": "Hello dear, I was just sitting here after lunch and thought I'd ring you.\nNothing particular, just wanted to hear your voice.\nOh, you know, good days and bad days.\nToday's a good one though.", "label": "not_fraud"}
+{"text": "I finally figured out that video call thing you set up for me, but today I just wanted a regular phone call.\nWell, your aunt came over on Sunday and we played cards for three hours and I won every game.\nEvery single one.\nShe was furious.", "label": "not_fraud"}
+{"text": "Your father and I were looking at photos last night and found that one from your graduation \u2014 the one where you're holding the flowers \u2014 and we both had a good cry.\nHe's good.\nHe's outside arguing with the lawnmower as we speak.", "label": "not_fraud"}
+{"text": "I made your grandfather's pot roast recipe last Sunday for the first time in years.\nI had to call you.", "label": "not_fraud"}
+{"text": "I got back from my morning walk and I thought, I haven't called you in too long.\nJust around the lake.\nTwo miles.", "label": "not_fraud"}
+{"text": "I beat your uncle at cards three times last night and I want it officially documented.\nHe does not, and I would like to keep it that way.", "label": "not_fraud"}
+{"text": "I tried that restaurant you suggested, the one downtown?\nThe portions were so small I made a sandwich when I got home.\nThe whole thing is a ripoff.\nI spent forty dollars and was hungry an hour later.", "label": "not_fraud"}
+{"text": "I got one of those robot vacuum things.\nIt's stuck under the couch right now and I had to rescue it twice today.\nHis name is Harold and he's testing my patience.", "label": "not_fraud"}
+{"text": "I told your aunt I learned how to text and now she won't stop sending me things.\nPictures of her cat every single day.\nI need you to teach me how to mute her without her knowing.", "label": "not_fraud"}
+{"text": "I watched that movie you told me about.\nThe one with the, uh, the Irish fellow.\nAnd I have questions and some complaints.\nIt was three hours long!\nThree hours!\nNobody needs three hours to tell a story.", "label": "not_fraud"}
+{"text": "I've been thinking a lot about your grandfather lately.\nThe anniversary is next week and some days it just catches me off guard.\nFifty-three.", "label": "not_fraud"}
+{"text": "I wanted to call because my doctor said some things at the last appointment that I'm trying to make sense of.\nSomething about my blood work.\nSome numbers were high.\nHe didn't seem too worried but I am.", "label": "not_fraud"}
+{"text": "I know this is silly but I've been feeling like a burden lately and I can't shake it.\nI don't know.\nI just feel like everyone's busy and I'm... in the way.", "label": "not_fraud"}
+{"text": "I found some old letters your grandmother wrote me and I thought you might want to hear some.\nThis one's from 1974.\nShe was at her sister's and she wrote... well, let me read it to you.", "label": "not_fraud"}
+{"text": "I want to start talking about some practical things.\nYou know, arrangements.\nWishes.\nWhile I'm still sharp enough to say it all properly.\nGood.\nGet a pen.", "label": "not_fraud"}
+{"text": "Hello, I'm calling to speak with someone about updating my will.\nI had a death in the family and I need to make some changes.", "label": "not_fraud"}
+{"text": "I'm calling to ask about Medicare supplemental plans.\nI don't think my current coverage is cutting it anymore.\nI think it's Plan G?\nMy daughter helped me pick it.", "label": "not_fraud"}
+{"text": "Hello, I'd like to set up automatic bill pay.\nMy daughter keeps telling me to do it but I want to understand how it works first.\nThank you.\nI don't like agreeing to things I don't understand.", "label": "not_fraud"}
+{"text": "Hello, I'm calling about my late husband's account.\nHe passed away last month and I'm not sure what I need to do.\nThank you.\nIt's just... there's so much to handle.", "label": "not_fraud"}
+{"text": "I've been getting calls from people saying they're from the IRS and they say I owe money.\nI wanted to call someone real to check.\nOh thank goodness.\nThey were very aggressive.", "label": "not_fraud"}
+{"text": "Hey, are you home?\nMy parents said I can come over but only if your parents are there.\nSweet.\nI'll bike over.\nLike twenty minutes.", "label": "not_fraud"}
+{"text": "I just got my permit!!\nMy mom let me drive us to CVS and I only almost hit one mailbox.\nDude, my hands were so sweaty.\nLike gripping the wheel for dear life.", "label": "not_fraud"}
+{"text": "Hey, want to study together tonight?\nI don't really need help, I just need someone to make sure I actually do it.\nDoes she still make those quesadillas?", "label": "not_fraud"}
+{"text": "I got into honors!\nI wanted to tell you before I posted anything.", "label": "not_fraud"}
+{"text": "Hey, I wanted to say sorry for being weird at lunch today.\nI think I was like, in my head about something.", "label": "not_fraud"}
+{"text": "So I tripped in front of literally the ENTIRE hallway today and I need to transfer schools.\nFull.\nFall.\nBackpack went one way, water bottle went the other.\nMr. Patterson asked if I was okay over the PA.\nIt is real.\nI was on the ground.\nIn front of Dylan.", "label": "not_fraud"}
+{"text": "My mom found my journal and she says she didn't read it but she DEFINITELY read it.\nShe asked me if I was 'happy at school.\n' She's never asked me that before.", "label": "not_fraud"}
+{"text": "I accidentally called my teacher 'mom' today.\nMrs. Hernandez.\nIn front of the whole class.\nI stood there for like five seconds and then just walked out.", "label": "not_fraud"}
+{"text": "I have been staring at this essay for three hours and I have written one sentence.\n'Throughout history, many things have happened.\n'", "label": "not_fraud"}
+{"text": "My dog ate my AirPods.\nAgain.\nThird pair.\nHe specifically waits until I set them down and then targets them.\nIt's calculated.", "label": "not_fraud"}
+{"text": "Hey this is kind of random but... are you okay?\nYou've been really quiet lately and I'm worried.\nI noticed.", "label": "not_fraud"}
+{"text": "I need to talk to someone.\nI think Emma and that whole group are like, purposely leaving me out of stuff and I can't tell if I'm imagining it.", "label": "not_fraud"}
+{"text": "I really messed up on the chem exam and I'm scared to tell my parents.\nI've been spiraling all day.\nLike a 54.", "label": "not_fraud"}
+{"text": "I don't know how to say this but I think I've been like, really depressed?\nAnd I don't know what to do.\nNo.\nYou're the first person I'm saying it to.", "label": "not_fraud"}
+{"text": "I had a fight with my parents.\nLike a bad one.\nAnd they said some stuff and I just needed to not be here right now.\nYeah I'm fine.\nI'm at the park by your house.", "label": "not_fraud"}
+{"text": "Hi, I'm calling about a part-time position I applied for online.\nI just wanted to make sure it went through.", "label": "not_fraud"}
+{"text": "Hi, I'm calling because I'd like to volunteer?\nI saw the listing on your website for weekend shifts.\nI'm 17.\nAnd probably like, four to six hours on weekends?", "label": "not_fraud"}
+{"text": "I'm calling about the scholarship application.\nI'm a junior and I want to get ahead of it.", "label": "not_fraud"}
+{"text": "Hi, I need to reschedule my driving test.\nI don't think I'm ready yet.\nI keep messing up parallel parking.\nThe 18th.", "label": "not_fraud"}
+{"text": "I'm calling about a charge on my debit card I don't recognize.\nMy parents told me to call myself.\n7201.", "label": "not_fraud"}
